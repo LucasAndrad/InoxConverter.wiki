@@ -23,19 +23,19 @@
 <table>
   <tr>
     <td style="backgroud-color:gray">O problema de</td>
-    <td>falta de uma ferramenta simples para geração de <i>landing pages</i></td>
+    <td>falta de uma ferramenta simples para conversão de medidas</i></td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">afeta</td>
-    <td>o setor de marketing</td>
+    <td>o desenvolvimento de softwares</td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">cujo o impacto é</td>
-    <td>um maior custo para utilizar <i>landing pages</i></td>
+    <td>um maior custo e baixa produtividade em códigos secundários</i></td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">Uma boa solução seria</td>
-    <td>uma aplicação simples para geração de <i>landing pages</i></td>
+    <td>uma aplicação simples para conversão de medidas e internacionalização</td>
   </tr>
 </table>
 
@@ -43,27 +43,27 @@
 <table>
   <tr>
     <td style="backgroud-color:gray">Para</td>
-    <td>o responsável pelo marketing digital</td>
+    <td>desenvolvedores Ruby on Rails</td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">Que</td>
-    <td>Não possui uma ferramenta acessível e otimizada para criação de <i>landing pages</i></td>
+    <td>Não possui uma ferramenta otimizada para conversão de medidas</td>
   </tr>
   <tr>
-    <td style="backgroud-color:gray">O Landing Generator</td>
-    <td>É uma aplicação de gestão de <i>landing pages</i></td>
+    <td style="backgroud-color:gray">O InoxConverter</td>
+    <td>É uma aplicação de Conversão de Medidas Universais</i></td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">Que</td>
-    <td>facilitará a criação das <i>landing pages</i></td>
+    <td>facilitará a criação das o uso adequado dessas medidas e a internacionalização</td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">ao contrário</td>
-    <td>de desenvolver uma página do zero</td>
+    <td>de desenvolver métodos matemáticos simples de conversão com valores fixos</td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">Nosso produto</td>
-    <td>oferecerá uma ferramenta de geração automática de <i>landing pages</i></td>
+    <td>oferecerá uma ferramenta de apoio a conversão de medidas em tempo real</td>
   </tr>
 </table>
 
@@ -71,12 +71,12 @@
 ### 3.1 Resumo dos envolvidos
 |Nome           |Descrição |Responsabilidades
 |---------------|----------|----------------|
-|Responsáveis pelo marketing|Equipe responsável pelo marketing em busca da captação de dados de potenciais clientes | Criar ferramentas para a obtenção de tais dados.
+|Equipe de Desenvolvimento do Projeto|Alunos da disciplina de Desenho de Software da UnB| Criação e gerenciamento do sistema de conversão de medidas|
 
 ### 3.2 Resumo dos usuários
 |Nome           |Descrição |Responsabilidades| Envolvido
 |---------------|----------|-----------------|----------|
-|Membro da equipe de marketing|Um membro da equipe que ficará responsável pela criação das <i>landing pages</i>| Criar a <i>landing pages</i> com base nas necessidades da equipe|Cliente
+|Desenvolvedores|Membro da equipe de desenvolvimento de aplicação em Ruby on Rails| Usufruir do sistema disponível observando o atendimento de suas necessidades|Cliente|
 
 ### 3.3 Ambiente do usuário
 
@@ -100,36 +100,6 @@
     <td>Média</td>
     <td>Não há</td>
     <td>Um framework que possibilite armazenar modelos de landing pages para uso</td>
-  </tr>
-  <tr>
-    <td>Criação de Thank-you-page</td>
-    <td>Alta</td>
-    <td>Ferramentas de terceiros ou desenvolvimento manual</td>
-    <td>Um framework que incorpore em suas landing pages a criação das Thank-you-page dentro do sistema institucional</td>
-  </tr>
-  <tr>
-    <td>Criação de modelos de Thank-you-page</td>
-    <td>Média</td>
-    <td>Não há</td>
-    <td>Um framework que possibilite armazenar modelos de Thank-you-page para uso</td>
-  </tr>
-  <tr>
-    <td>Tracking de clicks dentro da página</td>
-    <td>Média</td>
-    <td>não há</td>
-    <td>Captura automática de clique em links dentro da landing page</td>
-  </tr>
-  <tr>
-    <td>Tracking de acessos na página</td>
-    <td>Baixa</td>
-    <td>Ferramentas externas ao sistema</td>
-    <td>Acesso a essa informação dentro do próprio framework</td>
-  </tr>
-  <tr>
-    <td>Enviar Thank-you-email</td>
-    <td>Média</td>
-    <td>Não há</td>
-    <td>Envio automático no framework</td>
   </tr>
 </table>
 
