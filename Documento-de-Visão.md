@@ -3,6 +3,7 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
 |29/05/2017|0.1   |Criação do documento, introdução, posicionamento     |Vinícius Carvalho|
+|30/05/2017|0.2   |Posicionamento do Produto                            |Vinícius Carvalho|
 
 ## 1. Introdução
 <p align="justify">&emsp;&emsp; O documento de visão, tem como principal função obter um entendimento geral e objetivo do sistema proposto, através da exposição de suas características. Sendo responsável por alinhar o entendimento acerca do produto, através da abordagem de questões referentes ao mesmo. </p>
@@ -81,7 +82,7 @@
 ### 3.3 Ambiente do usuário
 
 ### 3.4 Principais Necessidades dos Usuários ou dos Envolvidos
-<p align="justify">&emsp;&emsp; O objetivo deste projeto é desenvolver uma solução de software que facilite a geração de <i>landing pages</i> de forma acessível a todos, já que grande parte das <i>landing pages</i> disponíveis no mercado podem apresentar um custo elevado. A partir dessa afirmação podemos identificar uma necessidade que os profissionais de marketing têm hoje em dia, que é mais facilidade e menor custo na criação de <i>landing pages</i>. </p>
+<p align="justify">&emsp;&emsp; O objetivo deste projeto é desenvolver uma solução de software que facilite a conversão de medidas universais.
 <table>
   <tr style="backgroud-color:gray">
     <th>Necessidade</th>
@@ -90,10 +91,10 @@
     <th>Solução Proposta</th>
   </tr>
   <tr>
-    <td>Criar landing pages personalizáveis</td>
+    <td>Converter medidas</td>
     <td>Alta</td>
-    <td>Desenvolvimento manual ou uso de sistemas de terceiros</td>
-    <td>Um framework que possa ser incorporado ao sistema institucional</td>
+    <td>Desenvolvimento manual com uso de valores fixos</td>
+    <td>Um framework que possa ser incorporado ao sistema de terceiros</td>
   </tr>
   <tr>
     <td>Criação de modelos de landing pages</td>
