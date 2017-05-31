@@ -31,4 +31,5 @@ Internacionalização:
 |Lucas Andrade         |lucasandradeunb@gmail.com  |[@lucasandrad](https://github.com/lucasandrad)|  
 
 </p>
-Projeto desenvolvido durante a disciplina Desenho de Software 2017/1 sob tutoria da professora Milene Serrano.<
+</p>
+Projeto desenvolvido durante a disciplina Desenho de Software 2017/1 sob tutoria da professora Milene Serrano.
