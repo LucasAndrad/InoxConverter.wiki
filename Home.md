@@ -29,3 +29,5 @@ Internacionalização:
 |Nicácio Bezerra Neto  |nicacionetobsb@gmail.com   |[@nicacioneto](https://github.com/nicacioneto)| 
 |Vinícius Carvalho     |vinisilvacar@gmail.com     |[@vinisilvacar](https://github.com/vinisilvacar)|   
 |Lucas Andrade         |lucasandradeunb@gmail.com  |[@lucasandrad](https://github.com/lucasandrad)|  
+
+<b>Projeto desenvolvido durante a disciplina Desenho de Software 2017/1 sob tutoria da professora Milene Serrano.</b>
