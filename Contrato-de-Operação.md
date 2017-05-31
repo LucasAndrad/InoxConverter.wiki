@@ -20,6 +20,6 @@
 ### **Precondições:**
 * Ter a gem configurada no projeto.
 ### **Pós-condições:**
-* A massa convertido para a medida necessária é retornada.
+* A massa convertida para a medida necessária é retornada.
 
 
