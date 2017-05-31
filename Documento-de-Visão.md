@@ -3,7 +3,7 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
 |29/05/2017| 1.0  |Criação do documento, introdução, posicionamento do produto     |Vinicius Carvalho e Júlio Xavier|
-|30/05/2017| 1.1 | Maior explanação, perfis dos envolvidos, definições e acrônimos, restrições, intervalos de qualidade | Júlio Xavier | 
+|30/05/2017| 1.1 | Maior explanação, perfis dos envolvidos, concorrentes, definições e acrônimos, restrições, intervalos de qualidade | Júlio Xavier | 
 
 ## 1. Introdução
 <p align="justify">&emsp;&emsp; O documento de visão, tem como principal função obter um entendimento geral e objetivo do sistema proposto, através da exposição de suas características. Sendo responsável por alinhar o entendimento acerca do produto, através da abordagem de questões referentes ao mesmo. </p>
