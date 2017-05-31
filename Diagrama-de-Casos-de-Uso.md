@@ -5,7 +5,7 @@
 |24/03/2017|1.0   |Listagem inicial dos casos de uso |Jhonatan Alves|
 |09/04/2017|1.1   |Construção do documento |Júlio Xavier e Jhonatan Alves|
 |05/05/2017|1.2   |Ajuste de Formatação no documento    |Vinicius Carvalho|
-|31/05/2017|2.0   |Adequação a nova proposta            |Nicácio Arruda   |  
+|31/05/2017|2.0   |Adequação a nova proposta            |Nicácio Arruda e Júlio Xavier   |  
 
 ## 1. Introdução
 
