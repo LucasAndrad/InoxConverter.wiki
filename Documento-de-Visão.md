@@ -4,22 +4,20 @@
 |----------|------|-----------------------------------------------------|-----------------|
 |29/05/2017| 1.0  |Criação do documento, introdução, posicionamento do produto     |Vinicius Carvalho e Júlio Xavier|
 |30/05/2017| 1.1 | Maior explanação, perfis dos envolvidos, concorrentes, definições e acrônimos, restrições, intervalos de qualidade | Júlio Xavier | 
+|31/05/2017| 1.2 | Revisão Geral do documento | Lucas Andrade | 
 
 ## 1. Introdução
-<p align="justify">&emsp;&emsp; O documento de visão, tem como principal função obter um entendimento geral e objetivo do sistema proposto, através da exposição de suas características. Sendo responsável por alinhar o entendimento acerca do produto, através da abordagem de questões referentes ao mesmo. </p>
+<p align="justify">&emsp;&emsp; O documento de visão, tem como principal função obter um entendimento geral e objetivo do sistema proposto, através da exposição de suas características. Sendo responsável por alinhar o entendimento acerca do produto, para que todos os envolvidos possam ter uma visão única do projeto. </p>
 
-### 1.1 Finalidade
-<p align="justify">&emsp;&emsp; A finalidade deste documento é abordar o projeto de forma ampla, expondo as características gerais de forma clara e objetiva, para que todos os envolvidos possam ter uma visão única do projeto. </p>
-
-### 1.2 Escopo
-<p align="justify">&emsp;&emsp; Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Dentro da disciplina, o grupo composto por Gesiel dos Santos Freitas, Vinícius da Silva Carvalho, Jhonatan Alves, Nicácio Arruda Bezerra Neto, Lucas Andrade Oliveira e Júlio César Xavier Portela de Souza tem como objetivo desenvolver um projeto a fim de aplicar os conhecimentos adquiridos em sala, bem como construir um software que possa facilitar a conversão internacional de medidas, para que desenvolvedores usufruam de uma <i>gem</i> disponível. </p>
+### 1.1 Escopo
+<p align="justify">&emsp;&emsp; Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Dentro da disciplina o grupo composto por Gesiel dos Santos Freitas, Vinícius da Silva Carvalho, Jhonatan Alves, Nicácio Arruda Bezerra Neto, Lucas Andrade Oliveira e Júlio César Xavier Portela de Souza, tem como objetivo desenvolver um projeto a fim de aplicar os conhecimentos adquiridos em sala, bem como construir um software que possa facilitar a conversão internacional de medidas, para que desenvolvedores usufruam de uma <i>gem</i> disponível. </p>
 
 <p align="justify">&emsp;&emsp; A solução de software deve contemplar uma <i>gem</i> em <i>Ruby on Rails</i> que auxilie na conversão de medidas universais bem como na internacionalização da aplicação de terceiros. Para isso a aplicação deve fornecer o recurso de conversão de: Medidas de Comprimento, Massa, Tempo, Temperatura, Velocidade, Volume, Data, Horário e Conversão de Moedas. </p>
 
-### 1.3 Definições, Acrônimos e Abreviações
+### 1.2 Definições, Acrônimos e Abreviações
 **Framework** - "Um framework (ou biblioteca), em desenvolvimento de software, é uma abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica."
 **Ruby on Rails** - Framework da linguagem de programação Ruby para desenvolvimento WEB.<br>
-**Gem** - “Gem” é uma biblioteca, um conjunto de arquivos Ruby reusáveis, etiquetada com um nome e uma versão.<br>
+**Gem** - “Gem” é uma biblioteca/plugin que contém um conjunto de arquivos Ruby reusáveis, etiquetada com um nome e uma versão.<br>
 
 ## 2. Posicionamento
 ### 2.1 Descrição do Problema
@@ -54,7 +52,7 @@
   </tr>
   <tr>
     <td style="backgroud-color:gray">O InoxConverter</td>
-    <td>É uma aplicação de Conversão de Medidas Universais</i></td>
+    <td>É uma aplicação de Conversão de Medidas Internacionais</i></td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">Que</td>
@@ -66,7 +64,7 @@
   </tr>
   <tr>
     <td style="backgroud-color:gray">Nosso produto</td>
-    <td>oferecerá uma ferramenta de apoio a conversão de diversas medidas em tempo real.</td>
+    <td>oferecerá uma ferramenta de apoio a conversão de diversas medidas em tempo real (para a conversão de moedas).</td>
   </tr>
 </table>
 
@@ -149,7 +147,7 @@
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Orientadora e avaliadora que dará suporte a respeito do desenvolvimento da <i>gem</i></td>
+    <td class="tg-031e">Orientadora e avaliadora que dará suporte a respeito do desenvolvimento da <i>gem</i> seguindo os critérios e pré-requisitos que devem ser atendidos na disciplina.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Responsabilidades</td>
@@ -168,6 +166,8 @@
     <td class="tg-baqh">-<br></td>
   </tr>
 </table>
+
+<br>
 
 <table class="tg">
   <tr>
@@ -270,5 +270,5 @@
 
 ## 8.4 Requisitos de Portabilidade
 
-<p align="justify"> &emsp;&emsp;A <i>gem</i> será, exclusivamente, para uso em sistemas desenvolvidos em Ruby On Rails, sendo disponibilizada no Github.</p>
+<p align="justify"> &emsp;&emsp;A <i>gem</i> será, exclusivamente, para uso em sistemas desenvolvidos em Ruby On Rails, sendo disponibilizada no Github e submetida para o repositório oficial [Ruby Gems](https://rubygems.org)</p>
 
