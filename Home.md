@@ -1,5 +1,3 @@
-## InoxConverter
-
 ![InoxConverter](https://github.com/vinisilvacar/InoxConverter/wiki/images/logo.jpg)
 
 <b><i>Ruby Gem</i></b> que auxilia na conversão de medidas universais bem como na internacionalização da aplicação de terceiros.
