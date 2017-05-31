@@ -1,3 +1,7 @@
+|Data      |Versão|Modificações                                         |Autor            |
+|----------|------|-----------------------------------------------------|-----------------|
+|31/05/2017| 1.1 | Criação do documento | Júlio Xavier | 
+
 ## 1. Política de Branch
 
 ### 1.1 Branch master
