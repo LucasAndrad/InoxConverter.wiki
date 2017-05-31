@@ -201,15 +201,15 @@
   </tr>
 </table>
 
-### 3.6 Demografia de mercados
+## 3.6 Demografia de mercados
 
-## 3.7 Alternativas e Concorrências
+### 3.6.1 Alternativas e Concorrências
 
-### 3.7.1 The Exchange Gem
+#### 3.6.1.1 The Exchange Gem
 
 <p align="justify"> &emsp;&emsp;Oferece fácil acesso a funções de conversão de moedas, no entanto, teve a manutenção descontinuada na versão 2.0 do Ruby e tem propósito mais específico.</p>
 
-### 3.7.2 RubyMoney
+#### 3.6.1.2 RubyMoney
 
 <p align="justify"> &emsp;&emsp;<i>Ruby Library</i> para lidar com conversão de moedas, tendo apenas este propósito específico.</p>
 
