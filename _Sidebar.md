@@ -14,6 +14,7 @@
 
 ### Gerência de Projeto
 * [[Plano de Medições]]
-* [[ Indicadores de qualidade ]]
+* [[Indicadores de qualidade ]]
+* [[Cronograma]]
 
 ### Padrões de Projeto
