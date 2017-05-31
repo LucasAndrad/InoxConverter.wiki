@@ -17,6 +17,7 @@
 - Formatação de datas e horários de acordo com a língua/localidade.
 
 </p> 
+
 - Conversão de moedas de acordo com a cotação da moeda.
 
 
