@@ -8,7 +8,7 @@ A branch master é considerada como a branch de produção, dessa forma, ela dev
 
 #### 1.3.1 Estórias de usuário
 
-As branchs para desenvolvimento das estórias de usuário devem ser criadas a partir da branch master e quando a implementação for finalizada, deve ser realizado merge com a branch [master]().
+As branchs para desenvolvimento das estórias de usuário devem ser criadas a partir da branch master e quando a implementação for finalizada a branch master deve ser integrada através de merge e depois de verificada a estabilidade, deve-se realizar merge da branch na master.
 
 Os nomes das branches de caso de uso devem seguir o padrão: ```USID-NomeDaEstoria```. Por exemplo: a branch da estoria que possui ID 01 e nome "Converter Comprimento" deverá ser: ```US01-ConverterComprimento```.
 
