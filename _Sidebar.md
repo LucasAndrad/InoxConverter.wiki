@@ -1,6 +1,6 @@
 [[ Home ]]
 
-[[ Indicadores de qualidade ]]
+[[ Política de trabalho ]]
 
 ### Requisitos
 * [[Documento de Visão]]
@@ -12,6 +12,7 @@
 
 ### Gerência de Projeto
 * [[Plano de Medições]]
+* [[ Indicadores de qualidade ]]
 
 ### Padrões de Projeto
 
