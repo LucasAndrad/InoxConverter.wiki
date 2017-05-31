@@ -14,7 +14,7 @@
 ### 1.2 Escopo
 <p align="justify">&emsp;&emsp; Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Dentro da disciplina, o grupo composto por Gesiel dos Santos Freitas, Vinícius da Silva Carvalho, Jhonatan Alves, Nicácio Arruda Bezerra Neto, Lucas Andrade Oliveira e Júlio César Xavier Portela de Souza tem como objetivo desenvolver um projeto a fim de aplicar os conhecimentos adquiridos em sala, bem como construir um software que possa facilitar a conversão internacional de medidas, para que desenvolvedores usufruam de uma <i>gem</i> disponível. </p>
 
-<p align="justify">&emsp;&emsp; A solução de software deve contemplar um framework em <i>Ruby on Rails</i> que auxilie na conversão de medidas universais bem como na internacionalização da aplicação de terceiros. Para isso a aplicação deve fornecer o recurso de conversão de: Medidas de Comprimento, Massa, Tempo, Temperatura, Velocidade, Volume, Data, Horário e Conversão de Moedas. </p>
+<p align="justify">&emsp;&emsp; A solução de software deve contemplar uma <i>gem</i> em <i>Ruby on Rails</i> que auxilie na conversão de medidas universais bem como na internacionalização da aplicação de terceiros. Para isso a aplicação deve fornecer o recurso de conversão de: Medidas de Comprimento, Massa, Tempo, Temperatura, Velocidade, Volume, Data, Horário e Conversão de Moedas. </p>
 
 ### 1.3 Definições, Acrônimos e Abreviações
 **Framework** - "Um framework (ou biblioteca), em desenvolvimento de software, é uma abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica."
