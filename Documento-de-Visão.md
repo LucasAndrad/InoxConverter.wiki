@@ -2,8 +2,7 @@
 
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
-|29/05/2017|0.1   |Criação do documento, introdução, posicionamento     |Vinícius Carvalho|
-|30/05/2017|0.2   |Posicionamento do Produto                            |Vinícius Carvalho|
+|29/05/2017| 1.0  |Criação do documento, introdução, posicionamento do produto     |Júlio Xavier|
 
 ## 1. Introdução
 <p align="justify">&emsp;&emsp; O documento de visão, tem como principal função obter um entendimento geral e objetivo do sistema proposto, através da exposição de suas características. Sendo responsável por alinhar o entendimento acerca do produto, através da abordagem de questões referentes ao mesmo. </p>
@@ -12,9 +11,9 @@
 <p align="justify">&emsp;&emsp; A finalidade deste documento é abordar o projeto de forma ampla, expondo as características gerais de forma clara e objetiva, para que todos os envolvidos possam ter uma visão única do projeto. </p>
 
 ### 1.2 Escopo
-<p align="justify">&emsp;&emsp; Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Dentro da disciplina, o grupo composto por Gesiel dos Santos Freitas, Vinícius da Silva Carvalho, Jhonatan Alves, Nicácio Arruda Bezerra Neto, Lucas Andrade Oliveira e Júlio César Xavier Portela de Souza, tem como objetivo desenvolver um projeto a fim de aplicar os conhecimentos adquiridos em sala, bem como construir um software que possa facilitar a conversão internacional de medidas, para que desenvolvedores usufruam de uma <i>gem</i> disponível. </p>
+<p align="justify">&emsp;&emsp; Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Dentro da disciplina, o grupo composto por Gesiel dos Santos Freitas, Vinícius da Silva Carvalho, Jhonatan Alves, Nicácio Arruda Bezerra Neto, Lucas Andrade Oliveira e Júlio César Xavier Portela de Souza tem como objetivo desenvolver um projeto a fim de aplicar os conhecimentos adquiridos em sala, bem como construir um software que possa facilitar a conversão internacional de medidas, para que desenvolvedores usufruam de uma <i>gem</i> disponível. </p>
 
-<p align="justify">&emsp;&emsp; A solução de software deve contemplar uma aplicação em <i>Ruby on Rails</i> que auxilie na conversão de medidas universais. Para isso a aplicação deve fornecer o recurso de conversão de: Medidas de Comprimento, Massa, Tempo, Temperatura, Velocidade, Volume, Data e Conversor de Moedas. </p>
+<p align="justify">&emsp;&emsp; A solução de software deve contemplar um framework em <i>Ruby on Rails</i> que auxilie na conversão de medidas universais bem como na internacionalização da aplicação de terceiros. Para isso a aplicação deve fornecer o recurso de conversão de: Medidas de Comprimento, Massa, Tempo, Temperatura, Velocidade, Volume, Data, Horário e Conversão de Moedas. </p>
 
 ### 1.3 Definições, Acrônimos e Abreviações
 **Rails** - Framework da linguagem de programação Ruby para desenvolvimento WEB.<br>
@@ -24,7 +23,7 @@
 <table>
   <tr>
     <td style="backgroud-color:gray">O problema de</td>
-    <td>falta de uma ferramenta simples para conversão de medidas</i></td>
+    <td>falta de um framework para conversão de medidas</i></td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">afeta</td>
@@ -36,7 +35,7 @@
   </tr>
   <tr>
     <td style="backgroud-color:gray">Uma boa solução seria</td>
-    <td>uma aplicação simples para conversão de medidas e internacionalização</td>
+    <td>uma <i>gem</i> simples para conversão de medidas e internacionalização</td>
   </tr>
 </table>
 
@@ -56,7 +55,7 @@
   </tr>
   <tr>
     <td style="backgroud-color:gray">Que</td>
-    <td>facilitará a criação das o uso adequado dessas medidas e a internacionalização</td>
+    <td>facilitará o uso adequado dessas medidas e a internacionalização da aplicação em que for utilizado</td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">ao contrário</td>
@@ -64,7 +63,7 @@
   </tr>
   <tr>
     <td style="backgroud-color:gray">Nosso produto</td>
-    <td>oferecerá uma ferramenta de apoio a conversão de medidas em tempo real</td>
+    <td>oferecerá uma ferramenta de apoio a conversão de diversas medidas em tempo real.</td>
   </tr>
 </table>
 
@@ -77,7 +76,7 @@
 ### 3.2 Resumo dos usuários
 |Nome           |Descrição |Responsabilidades| Envolvido
 |---------------|----------|-----------------|----------|
-|Desenvolvedores|Membro da equipe de desenvolvimento de aplicação em Ruby on Rails| Usufruir do sistema disponível observando o atendimento de suas necessidades|Cliente|
+|Desenvolvedores| Desenvolvedores que utilizam Ruby on Rails | Usufruir do sistema disponível observando o atendimento de suas necessidades|Cliente|
 
 ### 3.3 Ambiente do usuário
 
@@ -95,12 +94,6 @@
     <td>Alta</td>
     <td>Desenvolvimento manual com uso de valores fixos</td>
     <td>Um framework que possa ser incorporado ao sistema de terceiros</td>
-  </tr>
-  <tr>
-    <td>Criação de modelos de landing pages</td>
-    <td>Média</td>
-    <td>Não há</td>
-    <td>Um framework que possibilite armazenar modelos de landing pages para uso</td>
   </tr>
 </table>
 
