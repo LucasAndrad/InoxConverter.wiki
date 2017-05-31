@@ -5,7 +5,7 @@
 ### Requisitos
 * [[Documento de Visão]]
 * [[ProductBacklog]]
-* [[Documento de Caso de Uso]]
+* [[Diagrama de Casos de Uso]]
 
 ### Análise e Design
 * [[Contrato de Operação]]
