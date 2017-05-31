@@ -3,6 +3,7 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
 |29/05/2017| 1.0  |Criação do documento, introdução, posicionamento do produto     |Vinicius Carvalho e Júlio Xavier|
+|30/05/2017| 1.1 | Maior explanação, perfis dos envolvidos, definições e acrônimos, restrições, intervalos de qualidade | Júlio Xavier | 
 
 ## 1. Introdução
 <p align="justify">&emsp;&emsp; O documento de visão, tem como principal função obter um entendimento geral e objetivo do sistema proposto, através da exposição de suas características. Sendo responsável por alinhar o entendimento acerca do produto, através da abordagem de questões referentes ao mesmo. </p>
@@ -16,14 +17,16 @@
 <p align="justify">&emsp;&emsp; A solução de software deve contemplar um framework em <i>Ruby on Rails</i> que auxilie na conversão de medidas universais bem como na internacionalização da aplicação de terceiros. Para isso a aplicação deve fornecer o recurso de conversão de: Medidas de Comprimento, Massa, Tempo, Temperatura, Velocidade, Volume, Data, Horário e Conversão de Moedas. </p>
 
 ### 1.3 Definições, Acrônimos e Abreviações
-**Rails** - Framework da linguagem de programação Ruby para desenvolvimento WEB.<br>
+**Framework** - "Um framework (ou biblioteca), em desenvolvimento de software, é uma abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica."
+**Ruby on Rails** - Framework da linguagem de programação Ruby para desenvolvimento WEB.<br>
+**Gem** - “Gem” é uma biblioteca, um conjunto de arquivos Ruby reusáveis, etiquetada com um nome e uma versão.<br>
 
 ## 2. Posicionamento
 ### 2.1 Descrição do Problema
 <table>
   <tr>
     <td style="backgroud-color:gray">O problema de</td>
-    <td>falta de um framework para conversão de medidas</i></td>
+    <td>falta de uma <i>gem</i> para conversão de diversas medidas</i></td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">afeta</td>
@@ -72,6 +75,7 @@
 |Nome           |Descrição |Responsabilidades
 |---------------|----------|----------------|
 |Equipe de Desenvolvimento do Projeto|Alunos da disciplina de Desenho de Software da UnB| Criação e gerenciamento do sistema de conversão de medidas|
+|Patrocinador|Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora da disciplina de Desenho de Software| Orientar a equipe em eventuais dúvidas.|
 
 ### 3.2 Resumo dos usuários
 |Nome           |Descrição |Responsabilidades| Envolvido
@@ -93,22 +97,137 @@
     <td>Converter medidas</td>
     <td>Alta</td>
     <td>Desenvolvimento manual com uso de valores fixos</td>
-    <td>Um framework que possa ser incorporado ao sistema de terceiros</td>
+    <td>Uma <i>gem</i> que possa ser incorporado ao sistema de terceiros</td>
   </tr>
 </table>
 
-### 3.5 Demografia de mercados
+### 3.5 Perfis dos Envolvidos
 
-## 4. Visão geral do produto
+### 3.5.1 Equipe de Gestão e Desenvolvimento
+
+<table class="tg">
+  <tr>
+    <td class="tg-s6z2">Representantes</td>
+    <td class="tg-031e">Gesiel dos Santos Freitas, Vinícius da Silva Carvalho, Jhonatan Alves, Nicácio Arruda Bezerra Neto, Lucas Andrade Oliveira e Júlio César Xavier Portela de Souza</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Descriçao</td>
+    <td class="tg-031e">Desenvolvimento e gerenciamento do projeto.</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Tipo</td>
+    <td class="tg-031e">Estudantes da matéria Desenho de <i>Software</i> ministrada na Universidade do Gama (FGA - UnB).</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Responsabilidades</td>
+    <td class="tg-031e">Gerenciar, desenvolver, testar e implantar o <i>software</i></td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Critérios de Sucesso</td>
+    <td class="tg-031e">Finalizar o desenvolvimento e realizar a entrega da <i>gem</i> no tempo estipulado.</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Envolvimento</td>
+    <td class="tg-031e">Alto.</td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">Problemas/Comentários</td>
+    <td class="tg-yw4l">Organizar e cumprir prazos e metas de acordo com o tempo disponível para o desenvolvimento do software. Lidar com a inexperiência no desenvolvimento de frameworks/gems.</td>
+  </tr>
+</table>
+
+### 3.5.2.  Orientadores
+
+<table class="tg">
+  <tr>
+    <td class="tg-s6z2">Representantes</td>
+    <td class="tg-031e">Professora Milene Serrano</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Descriçao</td>
+    <td class="tg-031e">Professora na Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual professora da disciplina Desenho de <i>Software</i></td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Tipo</td>
+    <td class="tg-031e">Orientadora e avaliadora que dará suporte a respeito do desenvolvimento da <i>gem</i></td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Responsabilidades</td>
+    <td class="tg-031e">Avaliar a equipe de desenvolvimento e gestão e orientá-los em eventuais dúvidas</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Critérios de Sucesso</td>
+    <td class="tg-031e">Observar o sucesso da equipe de desenvolvimento.</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Envolvimento</td>
+    <td class="tg-031e">Médio.</td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">Problemas/Comentários</td>
+    <td class="tg-baqh">-<br></td>
+  </tr>
+</table>
+
+<table class="tg">
+  <tr>
+    <td class="tg-s6z2">Representante</td>
+    <td class="tg-031e">Arthur Temporim</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Descriçao</td>
+    <td class="tg-031e">Aluno da Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), atual monitor da matéria Desenho de <i>Software</i>.</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Tipo</td>
+    <td class="tg-031e">Orientador e avaliador que dará suporte a respeito do desenvolvimento da <i>gem</i>.</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Responsabilidades</td>
+    <td class="tg-031e">Avaliar e auxiliar a equipe de desenvolvimento.</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Critérios de Sucesso</td>
+    <td class="tg-031e">Correta avaliação dos artefatos e suporte à equipe.</td>
+  </tr>
+  <tr>
+    <td class="tg-s6z2">Envolvimento</td>
+    <td class="tg-031e">Médio.</td>
+  </tr>
+  <tr>
+    <td class="tg-baqh">Problemas/Comentários</td>
+    <td class="tg-yw4l">Avaliação e orientação inconsistente do projeto.</td>
+  </tr>
+</table>
+
+### 3.6 Demografia de mercados
+
+## 3.7 Alternativas e Concorrências
+
+### 3.7.1 The Exchange Gem
+
+<p align="justify"> &emsp;&emsp;Oferece fácil acesso a funções de conversão de moedas, no entanto, teve a manutenção descontinuada na versão 2.0 do Ruby e tem propósito mais específico.</p>
+
+### 3.7.2 RubyMoney
+
+<p align="justify"> &emsp;&emsp;<i>Ruby Library</i> para lidar com conversão de moedas, tendo apenas este propósito específico.</p>
+
+## 4. Descrição da Solução
 
 ### 4.1 Perspectiva do Produto
 
-### 4.2 Suposições e Dependências
+<p align="justify"> &emsp;&emsp;O aplicativo tem como objetivo ser uma ferramenta utilizada amplamente por desenvolvedores <i>Ruby on Rails</i> como um "canivete suíço" no que tange à problemas relacionados à conversão e internacionalização de suas aplicações.</p>
 
-## 5. Recursos
-<p align="justify">&emsp;&emsp; Os recursos do sistema foram descritos em formato de casos de uso, encontrados em documentos paralelos, como Diagrama de Casos de Uso e Especificação de Caso de Uso. </p>
+### 5. Recursos do produto
 
-## 6. Outros Requisitos do Produto
+
+| Benefício para o Cliente                  | Recursos de suporte                                                                                                                     |
+|---------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Facilita o processo de conversão de moedas | A <i>gem</i> disponibiliza funções para conversão entre moedas de acordo com sua cotação real |
+| Facilita a internacionalização da aplicação            | Disponibiliza a formatação e integração com o i18n de datas e horários |
+| Conversão entre medidas            | Converte entre unidades dos sitemas de medidas para comprimento, massa, tempo, temperatura, velocidade e volume |
+
+## 6. Requisitos do Produto
 ### 6.1 Requisitos Funcionais
 
 |ID  |Descrição|Prioridade|
@@ -129,3 +248,27 @@
 |----|--------|----------|
 |RNF01|-----|Alta|
 |RNF02|-----|Baixa|
+
+# 7. Restrições
+* Uso da Internet.
+* Utilização da linguagem Ruby.
+* Projeto deve ser finalizado até 22/06/2017.
+
+# 8. Intervalos de Qualidade
+
+## 8.1 Requisitos de Implementação
+
+<p align="justify"> &emsp;&emsp;Para a implementação do projeto em Ruby, será utilizado o modelo arquitetural <i>Model-View-Controller</i> (MVC).</p>
+
+## 8.2 Requisitos de Sistema 
+
+<p align="justify"> &emsp;&emsp;Esta aplicação deverá ser acessada através de um navegador.</p>
+
+## 8.3 Requisitos de Design
+
+<p align="justify"> &emsp;&emsp;A composição deste <i>software</i> será feita de maneira a tornar sua utilização autoexplicativa e fácil, de forma que sua documentação auxilie no seu uso.</p>
+
+## 8.4 Requisitos de Portabilidade
+
+<p align="justify"> &emsp;&emsp;A <i>gem</i> será, exclusivamente, para uso em sistemas desenvolvidos em Ruby On Rails, sendo disponibilizada no Github.</p>
+
