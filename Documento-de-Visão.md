@@ -96,12 +96,6 @@
     <td>Desenvolvimento manual com uso de valores fixos</td>
     <td>Um framework que possa ser incorporado ao sistema de terceiros</td>
   </tr>
-  <tr>
-    <td>Criação de modelos de landing pages</td>
-    <td>Média</td>
-    <td>Não há</td>
-    <td>Um framework que possibilite armazenar modelos de landing pages para uso</td>
-  </tr>
 </table>
 
 ### 3.5 Demografia de mercados
