@@ -1,6 +1,6 @@
 ## InoxConverter
 
-![InoxConverter](images/logo.png "Logo")
+![InoxConverter](images/logo.jpg "Logo")
 
 <p align="justify"> &emsp;&emsp; <i>Ruby Gem</i> que auxilia na conversão de medidas universais bem como na internacionalização da aplicação de terceiros.</p>
 <p align="justify"> &emsp;&emsp; Conversões de sistemas de medidas: </p>
