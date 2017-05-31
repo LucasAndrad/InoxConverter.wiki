@@ -1,5 +1,7 @@
 [[ Home ]]
 
+[[ Indicadores de qualidade ]]
+
 ### Requisitos
 * [[Documento de Visão]]
 
