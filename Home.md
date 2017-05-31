@@ -2,8 +2,8 @@
 
 ![InoxConverter](https://github.com/vinisilvacar/InoxConverter/wiki/images/logo.jpg)
 
-<p align="justify"> &emsp;&emsp; <i>Ruby Gem</i> que auxilia na conversão de medidas universais bem como na internacionalização da aplicação de terceiros.</p>
-<p align="justify"> &emsp;&emsp; Conversões de sistemas de medidas: </p>
+<b><i>Ruby Gem</i></b> que auxilia na conversão de medidas universais bem como na internacionalização da aplicação de terceiros.
+Conversões de sistemas de medidas:
 
 - Comprimento
 - Massa
@@ -12,7 +12,7 @@
 - Velocidade
 - Volume
 
-<p align="justify"> &emsp;&emsp; Internacionalização: </p>
+Internacionalização:
 
 - Formatação de datas e horários de acordo com a língua/localidade.
 
