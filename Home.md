@@ -4,6 +4,7 @@
 
 <p align="justify"> &emsp;&emsp; <i>Ruby Gem</i> que auxilia na conversão de medidas universais bem como na internacionalização da aplicação de terceiros.</p>
 <p align="justify"> &emsp;&emsp; Conversões de sistemas de medidas: </p>
+
 - Comprimento
 - Massa
 - Tempo
@@ -12,6 +13,7 @@
 - Volume
 
 <p align="justify"> &emsp;&emsp; Internacionalização: </p>
+
 - Formatação de datas e horários de acordo com a língua/localidade.
 
 </p> 
