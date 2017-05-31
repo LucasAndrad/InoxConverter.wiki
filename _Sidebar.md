@@ -2,21 +2,21 @@
 
 [[ Política de trabalho ]]
 
-### Requisitos
+## Requisitos
 * [[Documento de Visão]]
 * [[ProductBacklog]]
 * [[Diagrama de Casos de Uso]]
-## Elicitação de requisitos
+### Elicitação de requisitos
 * [[Questionário]]
 
-### Análise e Design
+## Análise e Design
 * [[Contrato de Operação]]
 * [[Plano de Gerenciamento de Configuração de Software]]
 * [[Folha de Estilo]]
 
-### Gerência de Projeto
+## Gerência de Projeto
 * [[Plano de Medições]]
 * [[Indicadores de qualidade ]]
 * [[Cronograma]]
 
-### Padrões de Projeto
+## Padrões de Projeto
