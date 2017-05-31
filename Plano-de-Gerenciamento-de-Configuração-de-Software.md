@@ -1,4 +1,3 @@
-# Plano de Gerenciamento de Configuração
 
 ## Histórico de Revisão
 | Data       | Versão | Descrição            | Autor          |
