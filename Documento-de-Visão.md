@@ -5,17 +5,18 @@
 |29/05/2017| 1.0  |Criação do documento, introdução, posicionamento do produto     |Vinicius Carvalho e Júlio Xavier|
 |30/05/2017| 1.1 | Maior explanação, perfis dos envolvidos, concorrentes, definições e acrônimos, restrições, intervalos de qualidade | Júlio Xavier | 
 |31/05/2017| 1.2 | Revisão Geral do documento | Lucas Andrade | 
+|31/05/2017| 1.3 | Correções e atualização do documento | Jhonatan Alves | 
 
 ## 1. Introdução
 <p align="justify">&emsp;&emsp; O documento de visão, tem como principal função obter um entendimento geral e objetivo do sistema proposto, através da exposição de suas características. Sendo responsável por alinhar o entendimento acerca do produto, para que todos os envolvidos possam ter uma visão única do projeto. </p>
 
 ### 1.1 Escopo
-<p align="justify">&emsp;&emsp; Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Dentro da disciplina o grupo composto por Gesiel dos Santos Freitas, Vinícius da Silva Carvalho, Jhonatan Alves, Nicácio Arruda Bezerra Neto, Lucas Andrade Oliveira e Júlio César Xavier Portela de Souza, tem como objetivo desenvolver um projeto a fim de aplicar os conhecimentos adquiridos em sala, bem como construir um software que possa facilitar a conversão internacional de medidas, para que desenvolvedores usufruam de uma <i>gem</i> disponível. </p>
+<p align="justify">&emsp;&emsp; Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da Faculdade do Gama (FGA) da Universidade de Brasília (UnB). Dentro da disciplina o grupo composto por Gesiel dos Santos Freitas, Vinícius da Silva Carvalho, Jhonatan Alves, Nicácio Arruda Bezerra Neto, Lucas Andrade Oliveira e Júlio César Xavier Portela de Souza, tem como objetivo desenvolver um projeto a fim de aplicar os conhecimentos adquiridos em sala, bem como construir um software que possa facilitar a conversão de medidas e internacionalização e localização de informações como data, moeda e números, para que desenvolvedores possam contar com essa função de forma simples em suas aplicações. </p>
 
-<p align="justify">&emsp;&emsp; A solução de software deve contemplar uma <i>gem</i> em <i>Ruby on Rails</i> que auxilie na conversão de medidas universais bem como na internacionalização da aplicação de terceiros. Para isso a aplicação deve fornecer o recurso de conversão de: Medidas de Comprimento, Massa, Tempo, Temperatura, Velocidade, Volume, Data, Horário e Conversão de Moedas. </p>
+<p align="justify">&emsp;&emsp; A solução de software deve contemplar uma <i>gem</i> em <i>Ruby on Rails</i> que auxilie na conversão de medidas, câmbio bem como a formatação de informações da aplicação de terceiros. Para isso a aplicação deve fornecer o recurso de conversão de: Medidas de Comprimento, Massa, Tempo, Temperatura, Velocidade, Volume e Moeda e formatação de Data, Horário e Números. </p>
 
 ### 1.2 Definições, Acrônimos e Abreviações
-**Framework** - "Um framework (ou biblioteca), em desenvolvimento de software, é uma abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica."
+**Framework** - "Um framework (ou biblioteca), em desenvolvimento de software, é uma abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica."<br>
 **Ruby on Rails** - Framework da linguagem de programação Ruby para desenvolvimento WEB.<br>
 **Gem** - “Gem” é uma biblioteca/plugin que contém um conjunto de arquivos Ruby reusáveis, etiquetada com um nome e uma versão.<br>
 
@@ -24,7 +25,7 @@
 <table>
   <tr>
     <td style="backgroud-color:gray">O problema de</td>
-    <td>falta de uma <i>gem</i> para conversão de diversas medidas</i></td>
+    <td>falta de uma <i>gem</i> para conversão de medidas e internacionalização de informações</i></td>
   </tr>
   <tr>
     <td style="backgroud-color:gray">afeta</td>
@@ -36,7 +37,7 @@
   </tr>
   <tr>
     <td style="backgroud-color:gray">Uma boa solução seria</td>
-    <td>uma <i>gem</i> simples para conversão de medidas e internacionalização</td>
+    <td>uma <i>gem</i> simples, mas completa para conversão de medidas e internacionalização</td>
   </tr>
 </table>
 
