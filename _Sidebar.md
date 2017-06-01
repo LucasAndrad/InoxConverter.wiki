@@ -8,6 +8,7 @@
 * [[Diagrama de Casos de Uso]]
 ### Elicitação de requisitos
 * [[Questionário]]
+* [[Entrevista]]
 
 ## Análise e Design
 * [[Contrato de Operação]]
@@ -20,3 +21,7 @@
 * [[Cronograma]]
 
 ## Padrões de Projeto
+* [[Adapter GoF]]
+* [[Facade GoF]]
+* [[Strategy GoF]]
+* [[Template GoF]]
