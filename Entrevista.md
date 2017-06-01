@@ -24,13 +24,13 @@ A entrevista foi composta por x perguntas, elaboradas pela equipe (exceto pelo e
 <br>**Pergunta 4. Como será feita a conversão de moedas em tempo real?**
 <br>Resposta 4. A conversão de moedas por ser feita consumindo uma API que fornece a cotação em tempo real.
 <br>
-<br>**Pergunta 5. Será possível adicionar unidades de medidas que não são contempladas pela aplicação? Por exemplo, um novo tipo de comprimento.
+<br>**Pergunta 5. Será possível adicionar unidades de medidas que não são contempladas pela aplicação? Por exemplo, um novo tipo de comprimento.**
 <br>Resposta .
 <br>
-<br>**Pergunta 6. O que os desenvolvedores terão que fazer para utilizar a gem/framework?
+<br>**Pergunta 6. O que os desenvolvedores terão que fazer para utilizar a gem/framework?**
 <br>Resposta .
 <br>
-<br>**Pergunta 7. Como será feita a conversão de medidas que não tem uma razão exata, como, por exemplo, temperatura?
+<br>**Pergunta 7. Como será feita a conversão de medidas que não tem uma razão exata, como, por exemplo, temperatura?**
 <br>Resposta .
 <br>
 <br>**Pergunta 8. 
