@@ -36,10 +36,12 @@ A entrevista foi composta por x perguntas, elaboradas pela equipe (exceto pelo e
 <br>**Pergunta 8. A gem poderá ser utilizada apenas em aplicações Ruby on Rails ou em Ruby também?**
 <br>Resposta .
 <br>
-<br>**Pergunta 9. Qual será a estratégia/fluxo para realizar uma conversão?**
+<br>**Pergunta 9. Qual será a estratégia/fluxo interno para realizar uma conversão?**
 <br>Resposta .
 <br>
-
+<br>**Pergunta 10. Onde a gem será disponibilizada?**
+<br>Resposta .
+<br>
 
 ## 4. Conclusão
 
