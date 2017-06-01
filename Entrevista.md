@@ -25,22 +25,22 @@ A entrevista foi composta por x perguntas, elaboradas pela equipe (exceto pelo e
 <br>Resposta 4. A conversão de moedas por ser feita consumindo uma API que fornece a cotação em tempo real.
 <br>
 <br>**Pergunta 5. Será possível adicionar unidades de medidas que não são contempladas pela aplicação? Por exemplo, um novo tipo de comprimento.**
-<br>Resposta .
+<br>Resposta 5.
 <br>
 <br>**Pergunta 6. O que os desenvolvedores terão que fazer para utilizar a gem/framework?**
-<br>Resposta .
+<br>Resposta 6.
 <br>
 <br>**Pergunta 7. Como será feita a conversão de medidas que não tem uma razão exata, como, por exemplo, temperatura?**
-<br>Resposta .
+<br>Resposta 7.
 <br>
 <br>**Pergunta 8. A gem poderá ser utilizada apenas em aplicações Ruby on Rails ou em Ruby também?**
-<br>Resposta .
+<br>Resposta 8.
 <br>
 <br>**Pergunta 9. Qual será a estratégia/fluxo interno para realizar uma conversão?**
-<br>Resposta .
+<br>Resposta 9.
 <br>
 <br>**Pergunta 10. Onde a gem será disponibilizada?**
-<br>Resposta .
+<br>Resposta 10.
 <br>
 
 ## 4. Conclusão
