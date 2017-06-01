@@ -33,7 +33,7 @@ A entrevista foi composta por x perguntas, elaboradas pela equipe (exceto pelo e
 <br>**Pergunta 7. Como será feita a conversão de medidas que não tem uma razão exata, como, por exemplo, temperatura?**
 <br>Resposta .
 <br>
-<br>**Pergunta 8. 
+<br>**Pergunta 8. A gem poderá ser utilizada apenas em aplicações Ruby on Rails ou em Ruby também?**
 <br>Resposta .
 <br>
 
