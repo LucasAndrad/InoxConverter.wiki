@@ -11,6 +11,28 @@ Com o objetivo de definir quais funcionalidades o sistema pretende contemplar fo
 A entrevista teve uma duração de aproximadamente 35 minutos. Uma entrevista relativamente rápida pois as perguntas eram respondidas de forma objetiva, com um detalhamento maior caso algum participante  tivesse alguma dúvida.
 
 ## 3. Perguntas e respostas
+A entrevista foi composta por x perguntas, elaboradas pela equipe (exceto pelo entrevistado).
+<br><br>**Pergunta 1. Quais os tipos de medidas vão ser trabalhadas na gem?**
+<br>Resposta 1. Medidas como: distancias, volume, área, tempo e moedas.
+<br>
+<br>**Pergunta 2. Qual a vantagem de ter muitas medidas e conversões na gem?**
+<br>Resposta 2. A vantagem é que poderemos atingir um número maior de usuários, e resolver o problema de forma mais ampla, além de ser um diferencial de outras gem's que já tentaram resolver esse problema porém apenas de forma parcial.
+<br>
+<br>**Pergunta 3. Como será feita a conversão das medidas?**
+<br>Resposta 3. A conversão das medidas pode ser feita usando o strategy, onde cada classe filha terá seus próprios métodos de conversão, por exemplo de dolar para real seria algo do tipo:  dollar_to_real(valor)
+<br>
+<br>**Pergunta 4. Como será feita a conversão de moedas em tempo real?**
+<br>Resposta 4. A conversão de moedas por ser feita consumindo uma API que fornece a cotação em tempo real.
+<br>
+<br>**Pergunta .**
+<br>Resposta .
+<br>
+<br>**Pergunta .**
+<br>Resposta .
+<br>
+<br>**Pergunta .**
+<br>Resposta .
+<br>
 
 
 ## 4. Conclusão
