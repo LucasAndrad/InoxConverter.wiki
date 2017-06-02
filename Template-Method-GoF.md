@@ -14,7 +14,8 @@
 <p aling='justify'>A motivação para utilizar esse padrão no projeto InoxConverter se deve ao fato da necessidade de facilitar a alteração do algoritmo principal. Permite a reutilização de código sem perder o controle dos algoritmos.</p>
 
 ### 1.2 Problema Solucionado
-<p aling='justify'>O problema a ser solucionado é que o <i>Template Method</i> vai tratar 
+<p aling='justify'>O problema a ser solucionado:
+O InoxConverter possui uma série de conversões diretas e indiretas. Para a realização destas conversões uma série de passos fixos deve ser seguida, porém a implementação destes passos nas subclasses varia, um exemplo prático é quando se tem uma conversão direta, onde os passos seguidos serão os mesmos de uma conversão indireta, entretanto, a implementação de cada passo será diferente.
 
 ## 2. Modelagem
 
