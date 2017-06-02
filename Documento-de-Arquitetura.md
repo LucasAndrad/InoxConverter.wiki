@@ -9,7 +9,7 @@
 | 31/05/2017 | 1.4    | Estruturação do Diagrama de Classes | Todos |
 | 01/06/2017 | 1.5    | Primeira versão estável do Diagrama de Classes | Jhonatan Alves |
 | 02/06/2017 | 1.6    | Revisão do diagrama e ajustes nos pontos de reutilização | Júlio Xavier | 
-
+|02/06/2017  | 1.5    | Linkagem com o documento de literatura | Nicácio Arruda |
 
 ### 1. Introdução
 <p align='justify'>O Documento de Arquitetura de Software tem como propósito fornecer a projeção e especificação da estrutura geral implementada no sistema, fornecendo todas as informações referentes ao controle da arquitetura, além de informações básicas sobre os requisitos arquiteturais e casos de uso presentes. Ele não se limita a apenas mostrar seu modelo arquitetural, mas também leva em consideração todo o sistema, sendo na fase de desenvolvimento ou na de uso do usuário.</p>
@@ -38,6 +38,10 @@ Nesse sistema haverá dois atores: o desenvolvedor Ruby e o aplicação que cons
     <p align='center'>Figura 02 - Diagrama de Classes.</p>
 
 ### 6. Pontos de Reutilização
+
+Acesse a nossa página de [**Literatura**](https://github.com/vinisilvacar/InoxConverter/wiki/Literatura)
+para um material detalhado acerca dos **Frameworks** e **Reutilização de Software**
+
 <p align='justify'>Este <i>framework</i> foi projetado com foco em reutilização e expansibilidade. Foram pensados dispositivos para que esses objetivos fossem contemplados. A seguir podemos ver como isso foi implementado no projeto de software.</p>
 
 #### 6.1 Classe <i>Converter</i>
