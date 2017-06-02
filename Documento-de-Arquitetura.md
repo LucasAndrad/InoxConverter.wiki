@@ -9,7 +9,7 @@
 | 31/05/2017 | 1.4    | Estruturação do Diagrama de Classes | Todos |
 | 01/06/2017 | 1.5    | Primeira versão estável do Diagrama de Classes | Jhonatan Alves |
 | 02/06/2017 | 1.6    | Revisão do diagrama e ajustes nos pontos de reutilização | Júlio Xavier | 
-|02/06/2017  | 1.5    | Linkagem com o documento de literatura e atualização do diagrama de casos de uso | Nicácio Arruda |
+|02/06/2017  | 1.7    | Linkagem com o documento de literatura e atualização do diagrama de casos de uso | Nicácio Arruda |
 
 ### 1. Introdução
 <p align='justify'>O Documento de Arquitetura de Software tem como propósito fornecer a projeção e especificação da estrutura geral implementada no sistema, fornecendo todas as informações referentes ao controle da arquitetura, além de informações básicas sobre os requisitos arquiteturais e casos de uso presentes. Ele não se limita a apenas mostrar seu modelo arquitetural, mas também leva em consideração todo o sistema, sendo na fase de desenvolvimento ou na de uso do usuário.</p>
