@@ -1,6 +1,7 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
-|01/06/2017| 1.0  |Criação do documento e dos tópicos  | Lucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho e Jhonatan Alves |
+|01/06/2017| 1.0  | Listagem dos requisitos não-funcionais, estratégias, rascunho do NFR | Gesiel Freitas e Júlio Xavier |
+|01/06/2017| 1.1  | Modelagem do NFR e especificação mais detalhada | Gesiel Freitas |
 
 ## 1. Introdução
 
