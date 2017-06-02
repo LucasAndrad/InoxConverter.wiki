@@ -14,5 +14,12 @@ A motivação para utilizar esse padrão no projeto InoxConverter se deve ao fat
 O problema a ser solucionado é que o Adapter vai tratar os dados fornecidos pela API (em formato JSON) para que eles possam ser utilizados nas funções de conversão escritas em código Ruby (versão da linguagem 2.3.1). Com isso o Adapter se mostra bastante eficiente para resolver a imcompatibilidade dos dados manipulados entre as classes da aplicação.
 
 ## 2. Modelagem
+![Adapter](images/adapter_inoxConverter.png "Modelagem do Adapter")
+    <p align='center'>Figura 01 - Modelagem do Adapter</p>
 
 ### 2.1 Detalhes da modelagem
+A classe API será o nosso Adaptee, pois é o sistema já existente que precisa ser adaptado.
+
+A classe CurrencyAdapter será a classe que vai fazer a adapção dos dados de JSON (classe API, adaptee)  para Ruby (classe Currency, target).
+
+A classe Currency será nosso Alvo (target), ou seja, a classe que o cliente (usuário da gem), vai utilizar.
