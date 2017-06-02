@@ -25,12 +25,25 @@ Nesse sistema haverá dois atores: o desenvolvedor Ruby e o aplicação que cons
 #### 4.2    Realizações de Casos de Uso
 
  ![Diagrama de Caso de Uso](images/UseCaseDiagram.png "Diagrama de Caso de Uso (1.0)")
-    Figura 01 - Diagrama de Casos de Uso.
+    <p align='center'>Figura 01 - Diagrama de Casos de Uso.</p>
 
 
-### 5 Diagrama de classes
+### 5. Diagrama de Classes
 
 ![Diagrama de Classes](images/ClassDiagram.png "Diagrama de Classes Atualizado")
+    <p align='center'>Figura 02 - Diagrama de Classes.</p>
 
-### 6.    Visão de Implantação
+### 6. Pontos de Reutilização
+<p align='justify'>Este <i>framework</i> foi projetado com foco em reutilização e expansibilidade. Foram pensados dispositivos para que esses objetivos fossem contemplados. A seguir podemos ver como isso foi implementado no projeto de software.</p>
+
+#### 6.1 Classe <i>Converter</i>
+<p align='justify'>Nessa classe temos o coração da nossa aplicação. A princípio foram projetadas diversas classes que faziam a conversão de diversos tipos de unidades, porém com o amadurecimento do projeto foi possível notar que todas conversões seguiam um mesmo roteiro, diferindo apenas em suas taxas de conversão, independente das unidades e tipos de medidas envolvidas. A partir desse raciocínio chegamos à classe <i>Converter</i> que faz esse processo, mudando apenas as taxas de conversão. Isso nos possibilitou criar uma solução infinitamente mais modularizada e expansível. Isso fica bastante claro ao observarmos que basta uma classe filha ser adicionada com as taxas de conversão da nova medida para termos um novo tipo de conversão, sem precisar de uma linha de código a mais no processo de conversão.</p>
+
+![Classe Converter](images/ConverterClass.png "Classe Converter")
+<p align='center'>Figura 03 - Classe <i>Converter</i>.</p>
+
+#### 6.2 Método <i>addUnit</i>
+<p align='justify'>Esse método é mais um dispositivo de expansibilidade do <i>framework</i>, onde apenas com a chamada desse método é possível adicionar uma nova unidade de medida às existentes. Devido ao modo como o <i>framework</i> foi projetado, as operações para realizar uma conversão já estão definidas e são genéricas independente da unidade que se use, logo, para criar um novo tipo de conversão basta adicionar as informações da taxa de conversão e do nome da medida utilizando o método <i>addUnit</i>.
+
+### 7.    Visão de Implantação
 <p align='justify'>Ao final do projeto o <i>framework</i> desenvolvido deverá ser uma <i>gem</i> disponível para que qualquer desenvolvedor Ruby possa adicioná-la ao seu projeto e consumir seus recursos.</p>
