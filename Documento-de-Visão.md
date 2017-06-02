@@ -20,6 +20,10 @@
 **Ruby on Rails** - Framework da linguagem de programação Ruby para desenvolvimento WEB.<br>
 **Gem** - “Gem” é uma biblioteca/plugin que contém um conjunto de arquivos Ruby reusáveis, etiquetada com um nome e uma versão.<br>
 
+Acesse a nossa página de [**Literatura**](https://github.com/vinisilvacar/InoxConverter/wiki/Literatura)
+para um material detalhado acerca dos **Frameworks** e **Reutilização de Software**
+
+
 ## 2. Posicionamento
 ### 2.1 Descrição do Problema
 <table>
