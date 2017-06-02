@@ -2,7 +2,8 @@
 
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
-|31/05/2017| 1.0 | Criação do documento e análise de respostas | Júlio Xavier | 
+|31/05/2017| 1.0 | Criação do documento | Júlio Xavier e Gesiel Freitas | 
+|02/06/2017| 1.1 | Análise das respostas | Júlio Xavier | 
 
 ## 1. Introdução
 <p align="justify">&emsp;&emsp; O documento visa analisar as respostas obtidas através da técnica de aplicação questionário utilizado como forma de elicitação de requisitos. A técnica de aplicação de questionário consiste em elaborar uma sequência de perguntas, dissertativas ou de múltipla escolha, de forma concisa e clara.  </p>
