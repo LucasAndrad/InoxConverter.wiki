@@ -19,5 +19,5 @@
 O InoxConverter possui uma série de conversões diretas e indiretas. Para a realização destas conversões uma série de passos fixos deve ser seguida, porém a implementação destes passos nas subclasses varia, um exemplo prático é quando se tem uma conversão direta, onde os passos seguidos serão os mesmos de uma conversão indireta, entretanto, a implementação de cada passo será diferente.
 
 ## 2. Modelagem
-
+[![template_method.png](https://s1.postimg.org/cdrl3ize7/template_method.png)](https://postimg.org/image/ev3casjaj/)
 ### 2.1 Detalhes da modelagem
