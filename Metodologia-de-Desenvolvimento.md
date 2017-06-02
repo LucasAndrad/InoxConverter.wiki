@@ -64,7 +64,7 @@ abstração e assim definindo os temas estratégicos. A partir disso, elaborar u
 versão inicial do documento de visão e levar o problema para o gerente de
 programa.
 
-#### 6.2 Nível de programa
+### 6.2 Nível de programa
 
 * <b>Product Owner</b>
 
@@ -99,10 +99,7 @@ empregadas para solução do problema.
 * <b>Documento de Requisitos não funcionais</b>: Documento que descreve
 todos os requisitos não funcionais da aplicação.
 
-* <b>Backlog do Programa:</b>Conjunto de features que são definidas a partir dos
-épicos, reduzindo o grau de abstração e criando algo mais próximo da
-implementação física do sistema, e sua matriz de rastreabilidade entre estas e os
-épicos.
+* <b>Backlog do Programa:</b> Conjunto de features que são definidas a partir dos requisitos compreendidos, reduzindo o grau de abstração e criando algo mais próximo da implementação física do sistema.
 
 * <b>Diagrama de Classes:</b> É uma representação da estrutura e relações das classes que servem de modelo para objetos.
 
@@ -120,7 +117,7 @@ equipe ágil (quantos pontos são feitos em tanto tempo).
 tarefas(estórias) que estão sendo efetuadas nessa sprint, e sua situação no
 desenrolar da sprint.
 
-Versão Final: Versão final do sistema, gerada após todos os épicos do
+* <b>Versão Final:</b> Versão final do sistema, gerada após todos os épicos do
 Portfólio backlog terem sido implementadas, e integradas ao projeto principal.
 
 
@@ -128,82 +125,82 @@ Portfólio backlog terem sido implementadas, e integradas ao projeto principal.
  
 * <b>Levantar os requisitos do framework:</b> Essa atividade consiste de usar técnicas de elicitação de requisitos para determinar os requisitos do framework.
  
-* <b>Papéis envolvidos:</b>
-- Product Owner.
-- Gerente de portfólio.
-* <b>Artefatos Gerados:</b>
-- Documento de visão.
+	<b>Papéis envolvidos:</b>
+		- Product Owner.
+		- Gerente de portfólio.
+	<b>Artefatos Gerados:</b>
+		- Documento de visão.
  
 * <b>Levantar requisitos não funcionais:</b> Essa atividade consiste na elaboração dos requisitos não funcionais do framework.
  
-* <b>Papéis envolvidos:</b>
-- Gerente de programa;
-* <b>Artefatos de entrada:</b>
-- Documento de visão
-* <b>Artefatos gerados:</b>
-- Documento contendo os requisitos não funcionais;
+	<b>Papéis envolvidos:</b>
+		- Gerente de programa;
+	<b>Artefatos de entrada:</b>
+		- Documento de visão
+	<b>Artefatos gerados:</b>
+		- Documento contendo os requisitos não funcionais;
  
 * <b>Definir backlog de programa:</b> Essa atividade consiste na elaboração da features, após processo de redução da abstração dos épicos.
  
-* <b>Papéis envolvidos:</b>
-- Gerente de programa;
-* <b>Artefatos de entrada:</b>
-- Documento de visão
-* <b>Artefatos gerados:</b>
--Backlog de programa;
+	<b>Papéis envolvidos:</b>
+		- Gerente de programa;
+	<b>Artefatos de entrada:</b>
+		- Documento de visão
+	<b>Artefatos gerados:</b>
+		-Backlog de programa;
 
 * <b>Criar diagrama de classes:</b> Essa atividade consiste na elaboração do diagrama de classes do framework.
  
-* <b>Papéis envolvidos:</b>
-- Gerente de programa;
-* <b>Artefatos de entrada:</b>
-- Documento de visão
-- diagrama de casos de uso
-* <b>Artefatos gerados:</b>
-- Diagrama de classes;
+	<b>Papéis envolvidos:</b>
+		- Gerente de programa;
+	<b>Artefatos de entrada:</b>
+		- Documento de visão
+		- diagrama de casos de uso
+	<b>Artefatos gerados:</b>
+		- Diagrama de classes;
  
 * <b>Criar documento de arquitetura:</b> Essa atividade consiste na elaboração do documento de arquitetura do framework.
  
-* <b>Papéis envolvidos:</b>
-- Gerente de programa;
-* <b>Artefatos de entrada:</b>
-- Documento de visão
-- diagrama de casos de uso
-- diagrama de classes
-* <b>Artefatos gerados:</b>
-- Documento de arquitetura;
+	<b>Papéis envolvidos:</b>
+		- Gerente de programa;
+	<b>Artefatos de entrada:</b>
+		- Documento de visão
+		- diagrama de casos de uso
+		- diagrama de classes
+	<b>Artefatos gerados:</b>
+		- Documento de arquitetura;
  
  
  
 * <b>Definir backlog de time:</b> Essa atividade consiste em utilizar os objetivos de incremento e as features do backlog de programa, e elaborar as estórias de usuário.
  
-* <b>Papéis envolvidos:</b>
-- Scrum Master.
-- Development Team;
-* <b>Artefatos de entrada:</b>
-- Backlog de programa;
-* <b>Artefatos gerados:</b>
-- Backlog de time;
+	<b>Papéis envolvidos:</b>
+		- Scrum Master.
+		- Development Team;
+	<b>Artefatos de entrada:</b>
+		- Backlog de programa;
+	<b>Artefatos gerados:</b>
+		- Backlog de time;
  
 * <b>Planejar Sprint (+):</b> Essa atividade consiste em planejar o que será feito na sprint.
  
 * <b>Priorizar users stories:</b> Esta atividade consiste em selecionar histórias de usuários para para serem implementadas na sprint.
  
-* <b>Papéis envolvidos:</b>
-- Product Owner;
-- Dev Team
-* <b>Artefatos de entrada:</b>
-- Backlog de time.
-* <b>Artefatos de saída:</b>
-- Backlog da Sprint
+	<b>Papéis envolvidos:</b>
+		- Product Owner;
+		- Dev Team
+	<b>Artefatos de entrada:</b>
+		- Backlog de time.
+	<b>Artefatos de saída:</b>
+		- Backlog da Sprint
  
  
 * <b>Validar users stories:</b> Essa atividade consiste em validar as estórias selecionadas para essa sprint.
 
-* <b>Papéis envolvidos:</b>
-- Product Owner;
-* <b>Artefatos de entrada:</b>
-- Backlog da Sprint.
+	<b>Papéis envolvidos:</b>
+		- Product Owner;
+	<b>Artefatos de entrada:</b>
+		- Backlog da Sprint.
  
  
 * <b>Refatorar users stories:</b> Essa atividade consiste em refatorar as
