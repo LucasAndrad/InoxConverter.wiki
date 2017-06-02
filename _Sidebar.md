@@ -5,6 +5,7 @@
 
 ## Requisitos
 * [[Documento de Visão]]
+* [[Especificação da proposta]]
 * [[ProductBacklog]]
 * [[Diagrama de Casos de Uso]]
 ### Elicitação de requisitos
