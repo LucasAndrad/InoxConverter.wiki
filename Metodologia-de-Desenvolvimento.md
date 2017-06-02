@@ -2,7 +2,6 @@
 |----------|------|-----------------------------------------------------|-----------------|
 |01/06/2017| 1.0  |Criação do documento                                 | Lucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho, Jhonatan Alves |
 |02/06/2017| 1.1  |Elaboração dos tópicos de Atividades e artefatos gerados | Lucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho, Jhonatan Alves |
-
 |02/06/2017| 1.2  |Correção das atividades do processo e adequação o processo e dos subsprocessos | GLucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho, Jhonatan Alves |
 
 
@@ -12,7 +11,7 @@
 
 ## 2. Processo de Desenvolvimento
 
-### 2.1 macro processo
+### 2.1 Macro processo
 ![Macroprocesso](images/ProcessDesenhoSafe.png "Macroprocesso")
 
 [Clique aqui para ampliar a imagem](images/ProcessDesenhoSafe.png)
