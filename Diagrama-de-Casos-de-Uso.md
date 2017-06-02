@@ -5,7 +5,8 @@
 |24/03/2017|1.0   |Listagem inicial dos casos de uso |Jhonatan Alves|
 |09/04/2017|1.1   |Construção do documento |Júlio Xavier e Jhonatan Alves|
 |05/05/2017|1.2   |Ajuste de Formatação no documento    |Vinicius Carvalho|
-|31/05/2017|2.0   |Adequação a nova proposta            |Nicácio Arruda e Júlio Xavier   |  
+|31/05/2017|2.0   |Adequação a nova proposta            |Nicácio Arruda e Júlio Xavier   | 
+|02/06/2017|2.1   |Atualização do diagrama de casos de uso 2.0| Nicácio Arruda | 
 
 ## 1. Introdução
 
@@ -43,3 +44,6 @@
 
 ### Versão 1.0
 ![Diagrama de Casos de Uso](images/UseCaseDiagram.png "Diagrama de Caso de Uso (1.0)")
+
+### Versão 2.0
+[![UseCaseDiagram0.png](https://s24.postimg.org/at26f2lb9/Use_Case_Diagram0.png)](https://postimg.org/image/bvccxm44h/)
