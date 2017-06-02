@@ -11,6 +11,7 @@
 * [[Entrevista]]
 
 ## Análise e Design
+* [[Documento de Arquitetura]]
 * [[Contrato de Operação]]
 * [[Plano de Gerenciamento de Configuração de Software]]
 * [[Folha de Estilo]]
