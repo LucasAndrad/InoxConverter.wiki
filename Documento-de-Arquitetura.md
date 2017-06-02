@@ -7,7 +7,8 @@
 | 30/05/2017 | 1.2    | Atualização da introdução | Jhonatan Alves |
 | 30/05/2017 | 1.3    | Diagrama de casos de uso incluído | Jhonatan Alves |
 | 31/05/2017 | 1.4    | Estruturação do Diagrama de Classes | Todos |
-| 01/05/2017 | 1.5    | Primeira versão estável do Diagrama de Classes | Jhonatan Alves |
+| 01/06/2017 | 1.5    | Primeira versão estável do Diagrama de Classes | Jhonatan Alves |
+| 02/06/2017 | 1.6    | Revisão do diagrama e ajustes nos pontos de reutilização | Júlio Xavier | 
 
 
 ### 1. Introdução
