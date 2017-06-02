@@ -10,15 +10,15 @@
 
 ### 1.1 Scaled Agile Framework (SAFe)
 
-SAFe (Scaled Agile Framework) é um framework escalável e bem documentado que provê práticas, papéis, atividades e artefatos para aplicar o desenvolvimento ágil em escalas corporativas.
-O SAFe é estruturado em quatro níveis, porém no projeto em questão estarão em foco três níveis: Portfólio, programa, Time.
+<p align='justify'> SAFe (Scaled Agile Framework) é um framework escalável e bem documentado que provê práticas, papéis, atividades e artefatos para aplicar o desenvolvimento ágil em escalas corporativas. </p>
+<p align='justify'> O SAFe é estruturado em quatro níveis, porém no projeto em questão estarão em foco três níveis: Portfólio, programa, Time. </p>
 
 ### 1.2 Scrum
 
-Scrum é um framework de desenvolvimento ágil, no qual surge o conceito de Sprint que apresenta time-box onde são especificadas um conjunto de atividades que devem ser executadas, essas atividades ficam em uma lista denominada Sprint Backlog. 
-No início de cada Sprint acontece uma reunião de planejamento denominada Sprint Planning Meeting, nesta reunião o Product Owner prioriza as Users Stories de maior valor ao produto para serem desenvolvidos na Sprint e estas são transferidas do Product Backlog para o Sprint Backlog pelo do Scrum Master, que atua como um facilitador. 
-Todos os dias, durante a Sprint, faz-se uma reunião diária de uns 10 a 15 minutos denominada Daily Meeting, seu objetivo é disseminar o conhecimento do que foi feito no dia anterior e o que será feito a seguir. 
-Ao final de cada Sprint a equipe se reúne e apresenta as funcionalidades implementadas, esta reunião é denominada Sprint Review Meeting, logo em seguida acontece a Sprint Retrospective onde são discutidas as dificuldades encontradas durante a Sprint. Finalmente, o time parte para o planejamento da nova Sprint e um novo ciclo se inicia.
+<p align='justify'> Scrum é um framework de desenvolvimento ágil, no qual surge o conceito de Sprint que apresenta time-box onde são especificadas um conjunto de atividades que devem ser executadas, essas atividades ficam em uma lista denominada Sprint Backlog. </p>
+<p align='justify'> No início de cada Sprint acontece uma reunião de planejamento denominada Sprint Planning Meeting, nesta reunião o Product Owner prioriza as Users Stories de maior valor ao produto para serem desenvolvidos na Sprint e estas são transferidas do Product Backlog para o Sprint Backlog pelo do Scrum Master, que atua como um facilitador. </p>
+<p align='justify'> Todos os dias, durante a Sprint, faz-se uma reunião diária de uns 10 a 15 minutos denominada Daily Meeting, seu objetivo é disseminar o conhecimento do que foi feito no dia anterior e o que será feito a seguir. </p>
+<p align='justify'> Ao final de cada Sprint a equipe se reúne e apresenta as funcionalidades implementadas, esta reunião é denominada Sprint Review Meeting, logo em seguida acontece a Sprint Retrospective onde são discutidas as dificuldades encontradas durante a Sprint. Finalmente, o time parte para o planejamento da nova Sprint e um novo ciclo se inicia. </p>
 
 ## 2. Processo de Desenvolvimento
 
