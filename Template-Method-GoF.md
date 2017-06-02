@@ -3,6 +3,7 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------| 
 |02/05/2017| 1.0  |Estruturação do Documento e Descrição do uso do Padrão | Vinicius Carvalho | 
+|02/05/2017| 1.1  |Complementação dos tópicos | Nicácio Arruda |
 
 ## 1. Template Method
 <p align='justify'> O padrão <i>Template Method</i> é utilizado quando uma ordem fixa de passos deve ser seguida para a resolução de um problema porém estes passos podem ser implementados de diferentes maneiras a depender de cada situação.
