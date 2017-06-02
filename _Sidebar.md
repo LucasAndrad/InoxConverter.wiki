@@ -1,7 +1,7 @@
 [[ Home ]]
 
-[[ Política de trabalho ]]
-[[ Metodologia de Desenvolvimento ]]
+*[[ Política de trabalho ]]
+*[[ Metodologia de Desenvolvimento ]]
 
 ## Requisitos
 * [[Documento de Visão]]
