@@ -24,6 +24,4 @@
 
 ## Padrões de Projeto
 * [[Adapter GoF]]
-* [[Facade GoF]]
-* [[Strategy GoF]]
-* [[Template GoF]]
++
