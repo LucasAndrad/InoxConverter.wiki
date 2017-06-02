@@ -1,6 +1,7 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
 |31/05/2017| 1.1 | Criação do documento | Júlio Xavier | 
+|02/06/2017| 1.2 | Adicionando Monitoramento de atividades, Trello e Reuniões | Lucas Andrade e Júlio Xavier | 
 
 ## 1. Política de Branch
 
@@ -31,3 +32,14 @@ A mensagem do commit deve ser escrita em inglês e deve respeitar o seguinte pad
 ### 3.1 Trello
 
 Para o monitoriamento de atividades a equipe vai usar um Kanban no Trello. No Kanban  constam as atividades que devem ser feitas (to do), as que já estão em andamento (doing) e as que já foram concluídas (done). Além disso é possível acompanhar o progresso de uma atividade em andamento e seus respectivos responsáveis. 
+
+### 3.2 Reuniões
+
+#### 3.2.1 Reunião Semanal
+
+Para uma melhor integração da equipe toda segunda acontece uma reunião presencial com duração entre 2 à 3 horas, com o objetivo de sincronizar as ideias e discutir possíveis problemas e impasses na implementação. 
+
+#### 3.2.2 Daily Meeting
+
+Para um acompanhando melhor das atividades que estão sendo realizadas ao longo da sprint a equipe realiza um daily meeting no qual todos os membros devem comunicar o que foi feito no dia anterior, o que será feito no dia e as dificuldades encontradas, caso existam.
+
