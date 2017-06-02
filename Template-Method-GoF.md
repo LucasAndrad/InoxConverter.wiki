@@ -21,3 +21,4 @@ O InoxConverter possui uma série de conversões diretas e indiretas. Para a rea
 ## 2. Modelagem
 [![template_method.png](https://s1.postimg.org/cdrl3ize7/template_method.png)](https://postimg.org/image/ev3casjaj/)
 ### 2.1 Detalhes da modelagem
+Na classe abstrata <i>Converter</i> temos a declaração da assinatura do método <i>convert</i> que é um dos passos que devem ser seguidos, e acompanhado dele temos o método template, que definirá a ordem dos passos. Em cada subclasse o passo <i>convert</i> será implementado de forma diferente mas sempre será executado obedecendo a ordem definida no método template.
