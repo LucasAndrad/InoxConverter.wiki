@@ -14,7 +14,7 @@
 ### 2.1 Questão 1
 ![InoxConverter](https://github.com/vinisilvacar/InoxConverter/wiki/images/questionario/Q1.png)
 #### Análise
-Verificar dentro do público alvo inicial (FGA-UnB) quais são as tecnologias utilizadas. Assim como esperado, um framework baseado em Ruby é o mais utilizado.
+Verificar dentro do público alvo inicial (desenvolvedores da FGA-UnB) quais são as tecnologias utilizadas. Assim como esperado, um framework baseado em Ruby é o mais utilizado.
 
 ### 2.2 Questão 2
 ![InoxConverter](https://github.com/vinisilvacar/InoxConverter/wiki/images/questionario/Q2.png)
