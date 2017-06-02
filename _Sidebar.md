@@ -11,6 +11,7 @@
 ### Elicitação de requisitos
 * [[Questionário]]
 * [[Entrevista]]
+* [[5W2H]]
 
 ## Análise e Design
 * [[Documento de Arquitetura]]
