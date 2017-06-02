@@ -2,7 +2,8 @@
 
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------| 
-|31/05/2017| 1.0 | Estrutura inicial do Documento | Lucas Andrade | 
+|31/05/2017| 0.5 | Estrutura inicial do Documento | Lucas Andrade | 
+|01/05/2017| 1.0 | Adicionando Modelagem e detalhes da mesma | Lucas Andrade, Júlio Xavier e Jhonatan Alves | 
 
 ## 1. Adapter
 Adapter (as vezes chamado de Wrapper) é um padrão GoF estrutural que tem como finalidade converter uma interface de um classe para que essa se comunique com a interface de outra classe inconpatível. Assim quando temos uma classe cuja a interface possui respostas ou conteúdos que não combinam com o esperado pelo cliente (ou por outra classe intermediária). 
@@ -18,7 +19,7 @@ O problema a ser solucionado é que o Adapter vai tratar os dados fornecidos pel
     <p align='center'>Figura 01 - Modelagem do Adapter</p>
 
 ### 2.1 Detalhes da modelagem
-A classe API será o nosso Adaptee, pois é o sistema já existente que precisa ser adaptado.
+A classe API será o nosso Adaptee, pois é o sistema já existente que precisa ser adaptado ao nosso (o novo sistema).
 
 A classe CurrencyAdapter será a classe que vai fazer a adapção dos dados de JSON (classe API, adaptee)  para Ruby (classe Currency, target).
 
