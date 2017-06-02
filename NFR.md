@@ -8,7 +8,7 @@
 
 ## 2. Modelagem
 
-![NFR-Framework](images/nfr_desenho.png "NFR-Framework")
+![NFR-Framework](images/nfr_desenho.jpg "NFR-Framework")
 
 
 ## 3. Especificações
@@ -27,7 +27,7 @@
 
 * <p align='justify'><b>Proteção contra erros do usuário:</b>	O Framework deve esta preparado para se proteger aos erros cometidos pelos usuários que o utilizaram.</p>
 
-3.3 Manutenibilidade
+### 3.3 Manutenibilidade
 
 * <p align='justify'><b>Modularidade:</b> O Framework é dividido em partes, onde estas partes são responsáveis por determinada ação especifica do sistema facilitando sua manitenção.</p>
 
