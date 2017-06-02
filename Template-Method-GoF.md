@@ -5,10 +5,15 @@
 |02/05/2017| 1.0  |Estruturação do Documento e Descrição do uso do Padrão | Vinicius Carvalho | 
 
 ## 1. Template Method
+<p align='justify'>Um <i>Template Method</i> auxilia na definição de um algoritmo com partes do mesmo definidos por métodos abstratos.O Padrão <i>Template Method</i> define o esqueleto de um algoritmo dentro de um método, transferindo alguns de seus passos para as subclasses. O <i>Template Method</i> permite que as subclasses redefinam certos passos de um algoritmo sem alterar a estrutura do próprio algoritmo.</p>
+
+<p aling='justify'>Portanto, o padrão Template Method basicamente oferece um método que define um algoritmo (uma sequência de passos) que pode, por sua vez, ser definido como abstrato para posteriormente ser implementado por uma subclasse. Pode-se notar que a estrutura do algoritmo fica inalterada mesmo com as subclasses fazendo parte da implementação.</p>
 
 ### 1.1 Motivação
+<p aling='justify'>A motivação para utilizar esse padrão no projeto InoxConverter se deve ao fato da necessidade de facilitar a alteração do algoritmo principal. Permite a reutilização de código sem perder o controle dos algoritmos.</p>
 
 ### 1.2 Problema Solucionado
+<p aling='justify'>O problema a ser solucionado é que o <i>Template Method</i> vai tratar 
 
 ## 2. Modelagem
 
