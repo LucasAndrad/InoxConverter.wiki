@@ -27,8 +27,8 @@
 Nesse sistema haverá dois atores: o desenvolvedor Ruby e o aplicação que consumirá o <i>framework</i>. O desenvolvedor projetará sua aplicação de forma que ela consuma recursos do <i>framework</i>.
 
 #### 4.2    Realizações de Casos de Uso
-[UseCaseDiagram0.png](https://postimg.org/image/bvccxm44h/)
-    <p align='center'>Figura 01 - Diagrama de Casos de Uso.</p>
+![Diagrama de Caso de Uso]([UseCaseDiagram0.png](https://postimg.org/image/bvccxm44h/))
+<p align='center'>Figura 01 - Diagrama de Casos de Uso.</p>
 
 
 ### 5. Diagrama de Classes
