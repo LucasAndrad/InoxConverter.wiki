@@ -24,7 +24,7 @@ Internacionalização:
 | Nome                 |  E-mail       |   Github  |  
 |---                   |---            |---        |
 |Gesiel Freitas        |gesiel.was.f@gmail.com     |[@GesielFreitas](https://github.com/GesielFreitas)|  
-|Jhonatan Alves        |jhonalves95@gmail.com      |[@jhonalves](https://github.com/jhonalves)|
+|Jhonatan Alves        |jhon_fla@hotmail.com      |[@jhonalves](https://github.com/jhonalves)|
 |Júlio César Xavier    |julioxavierr@gmail.com     |[@julioxavierr](https://github.com/julioxavierr)| 
 |Nicácio Bezerra Neto  |nicacionetobsb@gmail.com   |[@nicacioneto](https://github.com/nicacioneto)| 
 |Vinícius Carvalho     |vinisilvacar@gmail.com     |[@vinisilvacar](https://github.com/vinisilvacar)|   
