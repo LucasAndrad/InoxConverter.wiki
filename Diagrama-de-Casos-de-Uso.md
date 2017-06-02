@@ -46,4 +46,4 @@
 ![Diagrama de Casos de Uso](images/UseCaseDiagram.png "Diagrama de Caso de Uso (1.0)")
 
 ### Versão 2.0
-[![UseCaseDiagram0.png](https://s24.postimg.org/at26f2lb9/Use_Case_Diagram0.png)](https://postimg.org/image/bvccxm44h/)
+[![UseCaseDiagram1.png](https://s9.postimg.org/kmtkww6v3/Use_Case_Diagram1.png)](https://postimg.org/image/8xpl8xfwb/)
