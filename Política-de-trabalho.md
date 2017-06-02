@@ -25,3 +25,9 @@ A mensagem do commit deve ser escrita em inglês e deve respeitar o seguinte pad
 ```Shell
 [US01] Description
 ```
+
+## 3. Monitoramento de atividades
+
+### 3.1 Trello
+
+Para o monitoriamento de atividades a equipe vai usar um Kanban no Trello. No Kanban  constam as atividades que devem ser feitas (to do), as que já estão em andamento (doing) e as que já foram concluídas (done). Além disso é possível acompanhar o progresso de uma atividade em andamento e seus respectivos responsáveis. 
