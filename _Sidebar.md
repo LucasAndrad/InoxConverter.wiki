@@ -12,6 +12,7 @@
 * [[Questionário]]
 * [[Entrevista]]
 * [[5W2H]]
+* [[NFR]]
 
 ## Análise e Design
 * [[Documento de Arquitetura]]
