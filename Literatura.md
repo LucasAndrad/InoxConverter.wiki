@@ -1,4 +1,6 @@
-## Framework
+## Framework e Reutilização de Software
+
+Segundo Gimenes & Huzita (2005), Um dos principais objetivos da Engenharia de Software. Através da reutilização de software obtém-se um aumento da qualidade e redução dos esforços de desenvolvimento. A orientação a objetos fornece funcionalidades para que classes possam ser reutilizadas, bem como métodos por meio de seus mecanismos de herança e polimorfismo (Lundberg & Mattsson 1996). Componentes de software definem unidades reutilizadas que oferecem serviços através de interfaces bem definidas (Gimenes & Huzita, 2005). Padrões de Projeto é outra abordagem mais abstrata que objetiva a reutilização de projetos e soluções para problemas recorrentes.(Gamma et al., 1995)
 
 De acordo com _Craig Larman_ em seu livro **Apply UML and Patterns**, Second Edition _"Frameworks consistem em um conjunto extensível de objetos para funções relacionadas."_ O author cita exemplos comos os Frameworks GUI, como AWT ou SWING do Java. O framework possui como característica fornecer implementações para funções básicas e invariáveis e também fornecer mecanismos para que o desenvolvedor conecte funções variadas, ou modificar as funções existentes.
 
