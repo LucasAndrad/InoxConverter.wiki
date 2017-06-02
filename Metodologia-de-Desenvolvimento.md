@@ -1,13 +1,17 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
-|01/06/2017| 1.0  |Criação do documento                                 | Lucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho, Jhonatan Alves |
-|02/06/2017| 1.1  |Elaboração dos tópicos de Atividades e artefatos gerados | Lucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho, Jhonatan Alves |
-|02/06/2017| 1.2  |Correção das atividades do processo e adequação o processo e dos subsprocessos | GLucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho, Jhonatan Alves |
+|01/06/2017| 1.0  |Criação do documento                                 | Lucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho e Jhonatan Alves |
+|02/06/2017| 1.1  |Elaboração dos tópicos de Atividades e artefatos gerados | Lucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho e Jhonatan Alves |
+|02/06/2017| 1.2  |Correção das atividades do processo e adequação o processo e dos subsprocessos | Lucas Andrade, Júlio Xavier, Gesiel Freitas, Vinícius Carvalho e Jhonatan Alves |
+|02/06/2017| 1.3 | Justificativa da abordagem | Júlio Xavier, Gesiel Freitas e Lucas Andrade |
 
 
 ## 1. Justificativa da Abordagem
 
 ### 1.1 Scaled Agile Framework (SAFe)
+
+SAFe (Scaled Agile Framework) é um framework escalável e bem documentado que provê práticas, papéis, atividades e artefatos para aplicar o desenvolvimento ágil em escalas corporativas.
+
 
 ## 2. Processo de Desenvolvimento
 
