@@ -1,15 +1,17 @@
 [[ Home ]]
-
+* [[Literatura]]
 * [[ Política de trabalho ]]
 * [[ Metodologia de Desenvolvimento ]]
 
 ## Requisitos
 * [[Documento de Visão]]
+* [[Especificação da proposta]]
 * [[ProductBacklog]]
 * [[Diagrama de Casos de Uso]]
 ### Elicitação de requisitos
 * [[Questionário]]
 * [[Entrevista]]
+* [[5W2H]]
 
 ## Análise e Design
 * [[Documento de Arquitetura]]
@@ -24,6 +26,4 @@
 
 ## Padrões de Projeto
 * [[Adapter GoF]]
-* [[Facade GoF]]
-* [[Strategy GoF]]
-* [[Template GoF]]
++
