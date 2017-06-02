@@ -30,3 +30,4 @@
 ## Padrões de Projeto
 * [[Adapter GoF]]
 * [[Template Method GoF]]
+* [[Facade GoF]]
