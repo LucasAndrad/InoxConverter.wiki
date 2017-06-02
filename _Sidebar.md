@@ -1,3 +1,5 @@
+![InoxConverter](https://github.com/vinisilvacar/InoxConverter/wiki/images/logo.jpg)
+
 [[ Home ]]
 * [[Literatura]]
 * [[ Política de trabalho ]]
