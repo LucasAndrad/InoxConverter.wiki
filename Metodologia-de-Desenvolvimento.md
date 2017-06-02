@@ -125,11 +125,11 @@ Portfólio backlog terem sido implementadas, e integradas ao projeto principal.
  
 * <b>Levantar os requisitos do framework:</b> Essa atividade consiste de usar técnicas de elicitação de requisitos para determinar os requisitos do framework.
  
-	<b>Papéis envolvidos:</b>
-		- Product Owner.
-		- Gerente de portfólio.
-	<b>Artefatos Gerados:</b>
-		- Documento de visão.
+	<b>Papéis envolvidos:</b><br />
+		- Product Owner.<br />
+		- Gerente de portfólio.<br />
+	<b>Artefatos Gerados:</b><br />
+		- Documento de visão.<br />
  
 * <b>Levantar requisitos não funcionais:</b> Essa atividade consiste na elaboração dos requisitos não funcionais do framework.
  
