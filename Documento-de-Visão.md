@@ -6,6 +6,7 @@
 |30/05/2017| 1.1 | Maior explanação, perfis dos envolvidos, concorrentes, definições e acrônimos, restrições, intervalos de qualidade | Júlio Xavier | 
 |31/05/2017| 1.2 | Revisão Geral do documento | Lucas Andrade | 
 |31/05/2017| 1.3 | Correções e atualização do documento | Jhonatan Alves | 
+|02/06/2017| 1.4 | Linkagem com o documento de literatura | Nicácio Arruda |
 
 ## 1. Introdução
 <p align="justify">&emsp;&emsp; O documento de visão, tem como principal função obter um entendimento geral e objetivo do sistema proposto, através da exposição de suas características. Sendo responsável por alinhar o entendimento acerca do produto, para que todos os envolvidos possam ter uma visão única do projeto. </p>
