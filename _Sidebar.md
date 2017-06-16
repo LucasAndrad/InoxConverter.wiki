@@ -26,7 +26,7 @@
 * [[Plano de Medições]]
 * [[Indicadores de qualidade ]]
 * [[Cronograma]]
-
+* [[Metricas-Sprint1]]
 ## Padrões de Projeto
 * [[Adapter GoF]]
 * [[Template Method GoF]]
