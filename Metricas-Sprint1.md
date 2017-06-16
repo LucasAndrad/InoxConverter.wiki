@@ -17,5 +17,13 @@
 
 ### Análise dos Resultados:
 
-Os resultados obtidos mostram que o projeto obteve nota A em todos os aspectos medidos.
+Os resultados obtidos mostram que o projeto obteve nota A em todos os aspectos medidos, isso demonstra que o projeto está com uma boa qualidade quanto a:
+
+* Duplicação de código
+
+* Complexidade ciclomática 
+
+Boas práticas e Padronização = Verifica a utilização de boas práticas em projetos rails, analisa se o código está de acordo com as especificações estabelecidas pela comuidade rails. (Flay)
+
+Flog = Índice que mede a qualidade geral do código. Quanto pior o código, maior a pontuação. Quanto maior a pontuação, mais difícil é testar.
 
