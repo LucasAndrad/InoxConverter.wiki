@@ -31,3 +31,4 @@
 * [[Adapter GoF]]
 * [[Template Method GoF]]
 * [[Facade GoF]]
+* [[Strategy GoF]]
