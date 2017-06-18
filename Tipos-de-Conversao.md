@@ -11,8 +11,9 @@
 
  ### 2.1 
  ### 2.2 Tabela de moedas
-|Moeda|Sigla| |Moeda|Sigla|
-|Dolar|USD|   |KRW|WON COREIA SUL|
+|Moeda|Sigla|Moeda|Sigla|
+|---------------|-----|---------------|-----|
+|Dolar|USD|WON COREIA SUL|KRW|
  
 
 	
