@@ -29,7 +29,7 @@ A classe InoxConverter será a cliente responsável por usar as estratégias det
 
 ### 3. 0 Referências
 
-1.0 DEVMEDIA: Estudo e Aplicação do Padrão de Projeto Strategy - disponível em <http://www.devmedia.com.br/estudo-e-aplicacao-do-padrao-de-projeto-strategy/25856> acessado 17 de junho de 2017.
+1.0 DEVMEDIA: Estudo e Aplicação do Padrão de Projeto Strategy - disponível em <http://www.devmedia.com.br/estudo-e-aplicacao-do-padrao-de-projeto-strategy/25856> acessado em 17 de junho de 2017.
 
 2.0 Marcos Brizeno: Mão na Massa Strategy - disponivel em <https://brizeno.wordpress.com/category/padroes-de-projeto/strategy/> acessado em 17 de junho de 2017.
 
