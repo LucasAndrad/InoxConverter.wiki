@@ -10,6 +10,7 @@
 * [[Especificação da proposta]]
 * [[ProductBacklog]]
 * [[Diagrama de Casos de Uso]]
+
 ### Elicitação de requisitos
 * [[Questionário]]
 * [[Entrevista]]
@@ -23,12 +24,16 @@
 * [[Folha de Estilo]]
 
 ## Gerência de Projeto
-* [[Plano de Medições]]
-* [[Indicadores de qualidade ]]
 * [[Cronograma]]
+* [[Plano de Medições]]
+* [[Indicadores de qualidade]]
 * [[Metricas-Sprint1]]
+
 ## Padrões de Projeto
 * [[Adapter GoF]]
 * [[Template Method GoF]]
 * [[Facade GoF]]
 * [[Strategy GoF]]
+
+# Uso da _gem_
+* [[Tutorial de Instalação]]
