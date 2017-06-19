@@ -21,7 +21,7 @@
 * [[Documento de Arquitetura]]
 * [[Contrato de Operação]]
 * [[Plano de Gerenciamento de Configuração de Software]]
-* [[Folha de Estilo]]
+  * [[Folha de Estilo]]
 
 ## Gerência de Projeto
 * [[Cronograma]]
