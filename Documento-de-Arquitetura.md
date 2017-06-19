@@ -68,14 +68,14 @@ para um material detalhado acerca dos **Frameworks** e **Reutilização de Softw
 
 #### 7.2. Publicação da InoxConverter no RubyGems
 
-* <b>Empacotar: </b>Para empacotar a gem é preciso rodar o comando:<br /> 
-<p align='justify'><i>gem build inox_converter.gemspec<i/></p> 
+* <p align='justify'><b>Empacotar: </b>Para empacotar a gem é preciso rodar o comando</p> 
+    <i>gem build inox_converter.gemspec<i/></p> 
 <p align='justify'>Será gerando um arguivo inox_converter.gem</p>
 
 * <p align='justify'><b>Registar uma conta em RubyGems: </b>Para que a gem possa ser publicada no repositorio oficial do ruby é preciso term uma conta registrada, deve-se acessar o site rubygems.org e criar uma conta.</p>
 
-* <p align='justify'><b>enviar a gem para o repositorio: </b>Após a conta ser criada basta rodar o comando: </p>
-<p align='justify'><i>gem push inox_converter.gem </i></p>
+* <p align='justify'><b>enviar a gem para o repositorio: </b>Após a conta ser criada basta rodar o comando </p>
+    <i>gem push inox_converter.gem </i>
 <p align='justify'>Digitar seu email e senha e pronto, se não tiver outra gem publicada com esse mesmo nome a inox_converter estará publicada no repositorio global.</p>
 
 #### 7.3 Instalação
