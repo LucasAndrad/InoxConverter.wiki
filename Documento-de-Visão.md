@@ -236,24 +236,22 @@ para um material detalhado acerca dos **Frameworks** e **Reutilização de Softw
 ## 6. Requisitos do Produto
 ### 6.1 Requisitos Funcionais
 
-|ID  |Descrição|Prioridade|
-|----|--------|----------|
-|RF01|*******************|Média|
-|RF02|*******************|Alta|
-|RF03|*******************|Média|
-|RF04|*******************|Alta|
-|RF05|*******************|Alta|
-|RF06|*******************|Alta|
-|RF07|*******************|Média|
-|RF08|*******************|Média|
-|RF09|*******************|Alta|
+|ID  |Descrição|Prioridade||
+|----|--------|----------|---|
+|RF01|O sistema deve realizar a conversão de moedas com cotação em tempo real|Alta|Conversão e Internacionalização|
+|RF02|O sistema deve converter medidas de comprimento|Alta|Conversão|
+|RF03|O sistema deve converter medidas de volume|Alta|Conversão|
+|RF04|O sistema deve converter medidas de área|Alta|Conversão|
+|RF05|O sistema deve converter medidas de massa|Alta|Conversão|
+|RF06|O sistema deve converter medidas de tempo|Alta|Conversão|
+|RF07|O sistema deve converter formatos de hora|Média|Internacionalização|
+|RF08|O sistema deve converter formatos de data|Média|Internacionalização|
 
 ### 6.1 Requisitos não funcionais
 
 |ID  |Descrição|Prioridade|
 |----|--------|----------|
-|RNF01|-----|Alta|
-|RNF02|-----|Baixa|
+|RNF01|Interoperabilidade - integração entre sistemas|Alta|
 
 # 7. Restrições
 * Uso da Internet.
