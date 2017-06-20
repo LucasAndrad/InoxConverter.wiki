@@ -7,11 +7,30 @@
 ## 1. Introdução
  Este documento tem por finalidade especificar quais tipos de conversões a gem InoxConverter possui, e quais suas medidas suportadas.
 
-## 2. Moedas
- Todas as moedas disponíveis estão listadas no topico 2.2 deste documento, assim qualquer moeda que não esteja dentre as constantes não poderá ter sua conversão realizada pela InoxConverter.
+## 2. Comprimento
+|Nome português|Nome Inglês|Sigla|
+|----------------|-------------|
+|quilômetro|kilometer, kilometre|km|
+|hectômetro|hectometer, hectometre|hm|
+|decâmetro|decameter, decametre|dam|
+|metro|meter, metre|m|
+|decímetro|decimeter, decimetre|dm|
+|centímetro|centimeter, centimetre|cm|
+|milímetro|milimeter, milimetre|mm|
+|milha|mile|mi|
+|jarda|yard|yd|
+|pés|feet|ft|
+|polegada|inch|in|
+## 3. Volume
+## 4. Area
+## 5. Massa
+## 6. Tempo
+## 7. Formato de Data
 
- ### 2.1 
- ### 2.2 Tabela de moedas
+## 8. Moedas
+ Todas as moedas disponíveis estão listadas no topico 8.1 deste documento, assim qualquer moeda que não esteja dentre as constantes não poderá ter sua conversão realizada pela InoxConverter.
+
+ ### 8.1 Tabela de moedas
 |Moeda|Sigla|País|
 |---------------|-----|--------------|
 |DOLAR DOS EUA|USD|ESTADOS UNIDOS    |
