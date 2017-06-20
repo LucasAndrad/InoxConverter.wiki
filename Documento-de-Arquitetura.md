@@ -61,25 +61,27 @@ para um material detalhado acerca dos **Frameworks** e **Reutilização de Softw
 
 ### 7.    Visão de Implantação
 <p align='justify'>Ao final do projeto o <i>framework</i> desenvolvido deverá ser uma <i>gem</i> disponível para que desenvolvedores Ruby possam adicioná-la a seus projetos e consumir seus recursos através do gerenciador RubyGems.</p>
-#### 7.1 RubyGems
+
+#### 7.1. RubyGems
 <p>RubyGems é um gerenciador de pacotes para a linguagem Ruby que provê um formato padrão para a distribuição de programas Ruby e bibliotecas em um formato chamado de gem("jóia" do inglês), RubyGems foi criado por volta de 2003 e agora faz parte da biblioteca padrão do Ruby versão 1.9 ou superior.</p>
 <p>Ele permite que você baixe facilmente, instale e use pacotes de software Ruby no seu sistema, e esse pacote é chamado de gem onde contém aplicações ou bibliotecas Ruby.</p>
-#### 7.2 Publicação da InoxConverter no RubyGems
 
-* <b>Empacotar: </b>Para empacotar a gem é preciso rodar o comando:<br /> 
-<p align='justify'><i>gem build inox_converter.gemspec<i/></p> 
+#### 7.2. Publicação da InoxConverter no RubyGems
+
+* <p align='justify'><b>Empacotar: </b>Para empacotar a gem é preciso rodar o comando</p> 
+    <i>gem build inox_converter.gemspec<i/></p> 
 <p align='justify'>Será gerando um arguivo inox_converter.gem</p>
 
 * <p align='justify'><b>Registar uma conta em RubyGems: </b>Para que a gem possa ser publicada no repositorio oficial do ruby é preciso term uma conta registrada, deve-se acessar o site rubygems.org e criar uma conta.</p>
 
-* <p align='justify'><b>enviar a gem para o repositorio: </b>Após a conta ser criada basta rodar o comando: </p>
-<p align='justify'><i>gem push inox_converter.gem </i></p>
+* <p align='justify'><b>enviar a gem para o repositorio: </b>Após a conta ser criada basta rodar o comando </p>
+    <i>gem push inox_converter.gem </i>
 <p align='justify'>Digitar seu email e senha e pronto, se não tiver outra gem publicada com esse mesmo nome a inox_converter estará publicada no repositorio global.</p>
 
-#### 7.2 Instalação
+#### 7.3 Instalação
 <p align='justify'>Após a gem ser publicada a inox_converter poderá ser utilizada em qualquer projeto que use a linguagem Ruby e poderá ser instalada de duas maneiras</p>
 
-##### 7.2.1 Através do gemfile
+##### 7.3.1 Através do gemfile
 
 <p align='justify'>Na pasta da aplicação Ruby, especifique a inox_converter como dependencia do seu projeto.</p>
 
@@ -87,7 +89,7 @@ para um material detalhado acerca dos **Frameworks** e **Reutilização de Softw
 
 <p align='justify'>Depois é só rodar o comando bundle install na raiz da aplicação.</p>
 
-##### 7.2.2 Através do comando gem
+##### 7.3.2 Através do comando gem
 
 <p align='justify'>Na pasta raiz da aplicação rodar o comando</p>
 
