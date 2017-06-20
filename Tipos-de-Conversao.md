@@ -8,8 +8,9 @@
  Este documento tem por finalidade especificar quais tipos de conversões a gem InoxConverter possui, e quais suas medidas suportadas.
 
 ## 2. Comprimento
+
 |Nome português|Nome Inglês|Sigla|
-|----------------|-------------|
+|--------------|-----------|-----|
 |quilômetro|kilometer, kilometre|km|
 |hectômetro|hectometer, hectometre|hm|
 |decâmetro|decameter, decametre|dam|
