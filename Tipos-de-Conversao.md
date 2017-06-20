@@ -2,7 +2,9 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------| 
 |17/06/2017| 1.0 | Estrutura inicial do Documento e escrita dos tópicos referentes a moedas | Gesiel Freitas |
-20/06/2017| 1.0 | Conclusão da tabela de moedas | Gesiel Freitas | 
+|20/06/2017| 1.1 | Conclusão da tabela de moedas | Gesiel Freitas | 
+|20/06/2017| 1.2 | Conclusão da tabela de comprimento e volume | Gesiel Freitas |
+
 
 ## 1. Introdução
  Este documento tem por finalidade especificar quais tipos de conversões a gem InoxConverter possui, e quais suas medidas suportadas.
@@ -22,10 +24,31 @@
 |jarda|yard|yd|
 |pés|feet|ft|
 |polegada|inch|in|
+
 ## 3. Volume
+
+|Nome português|Nome Inglês|Sigla|
+|--------------|-----------|-----|
+|metro cúbico|cubicmetre|m3|
+|decâlitro|decaliter|dal|
+|litro|liter, litre|l|
+|decilitro|deciliter, decilitre|dl|
+|centilitro|centiliter, centilitre|cl|
+|mililitro|mililiter, mililitre|ml|
+|copo|glass|--|
+|colher de chá|teaspoon|--|
+|colher de sopa|tablespoon|--|
+|pés cúbicos|cubicfoot|ft3|
+
 ## 4. Area
+|Nome português|Nome Inglês|Sigla|
+|--------------|-----------|-----|
 ## 5. Massa
+|Nome português|Nome Inglês|Sigla|
+|--------------|-----------|-----|
 ## 6. Tempo
+|Nome português|Nome Inglês|Sigla|
+|--------------|-----------|-----|
 ## 7. Formato de Data
 
 ## 8. Moedas
