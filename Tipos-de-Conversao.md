@@ -58,7 +58,6 @@
 
 |Nome português|Nome Inglês|Sigla|
 |--------------|-----------|-----|
-
 |tonelada|tonne, metric ton|t|
 |quilograma|kilogram|kg|
 |grama|gram|g|
@@ -85,8 +84,8 @@
 
 ## 7. Formato de Data e hora
 
-|formato||Sigla|exemplo
-|-----------|-----|
+|formato||Sigla|exemplo|
+|-----------|-----|-----|
 |yyyy/mm/dd|YMD|2017/01/13|
 |dd/mm/yyyy|DMY|13/01/2017|
 |mm/dd/yyyy|MDY|01/13/2017|

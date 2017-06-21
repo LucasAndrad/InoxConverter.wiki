@@ -28,9 +28,9 @@ pronto a inox converter já esta pronta para uso.
 
 2.1 exemplos de conversão
 
-<p><b>exemplo:</b> converter 20 quilometro para metro</p>
+<p><b>exemplo:</b> converter 20 quilômetros para metros</p>
 
-	*metro = InoxConverter.convertLenght(20, "kilometer", 'meter')*
+<i>metro = InoxConverter.convertLenght(20, "kilometer", 'meter')</i>
 
 <p><b>metro:</b> guarda o valor de retorno da conversão.
 <p><b>kilometer ou kilometre: </b>unidade de medida que você dispoe no caso vale 20 referente ao primeiro valor do parametro da função.</p>
@@ -38,9 +38,9 @@ pronto a inox converter já esta pronta para uso.
 
 <p><b>Observação importante:</b> todos os parametros da funcão devem esta em inglês.</p>
 
-<p><b>exemplo:</b> converter 30 decâmetro em decímetro</p>
+<p><b>exemplo:</b> converter 30 decâmetros para decímetros</p>
 
-	*decimetro = InoxConverter.convertLenght(30, "decameter", "decimeter")*
+<i>decimetro = InoxConverter.convertLenght(30, "decameter", "decimeter")</i>
 
 
 <p><b>decimetro:</b> guarda o valor de retorno da conversão.
@@ -51,7 +51,7 @@ pronto a inox converter já esta pronta para uso.
 
 <p><b>exemplo:</b> converter 344.4 decimetros em decâmetros</p>
 
-	*decamentro = InoxConverter.convertLenght(344.4, "decimeter", "decameter").round(2)*
+<i>decamentro = InoxConverter.convertLenght(344.4, "decimeter", "decameter").round(2)</i>
 
 <p><b>decamentro:</b> guarda o valor de retorno da conversão igual a 3.44.
 <p><b>decimeter ou decimetre:</b>unidade de medida que você dispoe no exemplo vale 30 referente ao primeiro valor do parametro da função.</p>
