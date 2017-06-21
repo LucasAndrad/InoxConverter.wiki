@@ -27,7 +27,8 @@
 * [[Cronograma]]
 * [[Plano de Medições]]
 * [[Indicadores de qualidade]]
-* [[Metricas-Sprint1]]
+* [[Sprint1 Métricas e Resultados]]
+* [[Sprint2 Métricas e Resultados]]
 
 ## Padrões de Projeto
 * [[Adapter GoF]]
