@@ -30,35 +30,35 @@ pronto a inox converter já esta pronta para uso.
 
 <p><b>exemplo:</b> converter 20 quilometro para metro</p>
 
-	<i>metro = InoxConverter.convertLenght(20, "kilometer", 'meter')</i>
+	*metro = InoxConverter.convertLenght(20, "kilometer", 'meter')*
 
 <p><b>metro:</b> guarda o valor de retorno da conversão.
-<<p><b>kilometer ou kilometre: </b>unidade de medida que você dispoe no caso vale 20 referente ao primeiro valor do parametro da função.</p>
+<p><b>kilometer ou kilometre: </b>unidade de medida que você dispoe no caso vale 20 referente ao primeiro valor do parametro da função.</p>
 <p><b>meter ou metre: </b>unidade que deseja obter o retorno, no exemplo acima o retorno será 20000 metros</p>
 
 <p><b>Observação importante:</b> todos os parametros da funcão devem esta em inglês.</p>
 
 <p><b>exemplo:</b> converter 30 decâmetro em decímetro</p>
 
-	<i>decimetro = InoxConverter.convertLenght(30, "decameter", "decimeter")</i>
+	*decimetro = InoxConverter.convertLenght(30, "decameter", "decimeter")*
 
-onde:
+
 <p><b>decimetro:</b> guarda o valor de retorno da conversão.
-<<p><b>decameter ou decametre: </b>unidade de medida que você dispoe no exemplo vale 30 referente ao primeiro valor do parametro da função.</p>
+<p><b>decameter ou decametre: </b>unidade de medida que você dispoe no exemplo vale 30 referente ao primeiro valor do parametro da função.</p>
 <p><b>decimeter ou decimetre: </b>unidade que deseja obter o retorno, no exemplo acima o retorno será 2000 decimetros</p>
 
 ### 2.2 Limitando as casas decimais
 
 <p><b>exemplo:</b> converter 344.4 decimetros em decâmetros</p>
 
-	<i>decamentro = InoxConverter.convertLenght(344.4, "decimeter", "decameter").round(2)</i>
+	*decamentro = InoxConverter.convertLenght(344.4, "decimeter", "decameter").round(2)*
 
 <p><b>decamentro:</b> guarda o valor de retorno da conversão igual a 3.44.
 <p><b>decimeter ou decimetre:</b>unidade de medida que você dispoe no exemplo vale 30 referente ao primeiro valor do parametro da função.</p>
 <p><b>decameter ou decametre: </b>unidade que deseja obter o retorno, no exemplo acima o retorno será 3.44 decâmetros</p>
 <p><b>round(2)</b>arredonda para duas casas decimais a conversão</p>
 
-Para saber quais unidades de comprimento a Inox Converter suporta clique <a href="Tipos-de-Coversao.md">aqui</a> Conversão]]
+Para saber quais unidades de comprimento a Inox Converter suporta clique no link a seguir *[[Tipos-de-Conversao]]*
 
 
 ## 4. Convertendo unidades de volume
