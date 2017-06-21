@@ -41,17 +41,62 @@
 |pés cúbicos|cubicfoot|ft3|
 
 ## 4. Area
+
 |Nome português|Nome Inglês|Sigla|
 |--------------|-----------|-----|
+|quilômetro quadrado |square kilometre, square kilometer|km2|
+|metro quadrado|square meter, square metre|m2|
+|centímetro quadrado |square centimeter, square centimetre|cm2|
+|milha quadrada|square mile|mi2|
+|jarda quadrada|square yard|yd2|
+|pé ao quadrado|square foot|ft2|
+|polegada quadrada|square inch|in2|
+|hectare|hectare|ha|
+|medida agrária|acre|ac|
+
 ## 5. Massa
+
 |Nome português|Nome Inglês|Sigla|
 |--------------|-----------|-----|
+
+|tonelada|tonne, metric ton|t|
+|quilograma|kilogram|kg|
+|grama|gram|g|
+|miligrama|miligram|mg|
+|micrograma|microgram|--|
+|tonelada imperial|imperial ton|--|
+|--|us ton|--|
+|pedra|stone|st|
+|libra|pound|lb|
+|onça|ounce|oz|
+
 ## 6. Tempo
+
 |Nome português|Nome Inglês|Sigla|
 |--------------|-----------|-----|
-## 7. Formato de Data
+|segundo|second|s|
+|minuto|minute|min|
+|hora|hour|h|
+|dia|day|--|
+|semana|week|--|
+|ano|year|--|
+|ano bissexto|leap year|--|
+
+
+## 7. Formato de Data e hora
+
+|formato||Sigla|exemplo
+|-----------|-----|
+|yyyy/mm/dd|YMD|2017/01/13|
+|dd/mm/yyyy|DMY|13/01/2017|
+|mm/dd/yyyy|MDY|01/13/2017|
+|24 horas e minutos|24hm|23:20|
+|12 horas e minutos|12hm|10:20 pm|
+|24 horas, minutos e segundo|24hms|23:20:12|
+|12 horas, minutos e segundos|12hms|10:20:12 pm|
 
 ## 8. Moedas
+
  Todas as moedas disponíveis estão listadas no topico 8.1 deste documento, assim qualquer moeda que não esteja dentre as constantes não poderá ter sua conversão realizada pela InoxConverter.
 
  ### 8.1 Tabela de moedas
