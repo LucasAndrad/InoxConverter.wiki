@@ -6,7 +6,6 @@
 * [[ Metodologia de Desenvolvimento ]]
 
 # Uso da _gem_
-* [[Tutorial de Instalação]]
 * [[Manual de Usuário]]
 
 ## Requisitos
