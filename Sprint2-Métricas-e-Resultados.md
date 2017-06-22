@@ -1,4 +1,4 @@
-##Sprint 1
+##Sprint 2
 
 ## Histórico de Revisão
 
@@ -273,3 +273,13 @@
 
 
 ### Análise dos Resultados:
+
+Os resultados obtidos mostram que o projeto continuou com nota A em quase todos os aspectos medidos, isso apenas um arquivo de testes apresentou baixa qualidade, isso se deve a duplicação de código existente, porém isso foi necessário para se testar cada caso de teste, todavia a análise de qualidade geral demonstrou que o projeto está com uma boa qualidade quanto a:
+
+* Duplicação de código
+
+* Complexidade ciclomática
+
+* Boas práticas e Padronização = Verifica a utilização de boas práticas em projetos rails, analisa se o código está de acordo com as especificações estabelecidas pela comuidade rails. (Flay)
+
+* Flog = Índice que mede a qualidade geral do código. Quanto pior o código, maior a pontuação. Quanto maior a pontuação, mais difícil é testar.
