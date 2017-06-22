@@ -59,7 +59,7 @@ Por fim foi decidido que o escopo da gem Inox Converter deve contemplar formatos
 
 
 ## 5. Referências
-<br>
+
 [DevMedia](https://www.devmedia.com.br/engenharia-de-software-2-tecnicas-para-levantamento-de-requisitos/9151)
-<br>
+
 [Danresa](https://www.danresa.com.br/fabrica-de-software/index.php/principais-tecnicas-de-levantamento-de-requisitos-de-sistemas)
