@@ -15,10 +15,11 @@ Inox Converter é uma gem para conversão de medidas universais(peso, volume, te
 A instalação pode ser feita de duas maneiras distintas, mas ambas tem o mesmo resultado.
 
 ### 2.1 Gemfile 
-Para realizar a instalação da Inox Converter em seu projeto adicione essa linha no seu GemFile da sua aplicação.
+Para realizar a instalação da Inox Converter em seu projeto adicione essas duas linhas no GemFile da sua aplicação.
 
 ```ruby	
   gem 'inox_converter'
+  gem 'rest-client'
 ```
 Após isso no terminal execute o comando abaixo
 
@@ -32,6 +33,7 @@ Para instalar a partir do gem install execute o comando abaixo
 
 ```script
   gem install inox_converter
+  gem install rest-client
 ```
 
 pronto a inox converter já esta pronta para uso.
