@@ -39,3 +39,4 @@
 * [[Template Method GoF]]
 * [[Facade GoF]]
 * [[Strategy GoF]]
+* [[Grasps]]

@@ -5,6 +5,8 @@
 |Data      |Versão|Modificações|Autor|
 |----------|------|------------|-----|
 |21/06/2017|1.0   | Criação do documento |  Nicácio Arruda   |
+|22/06/2017|1.1   | Complementação do documento |  Nicácio Arruda   |
+
 
 ## 1. Planejamento da Sprint
 ### 1.1 Backlog da Sprint
@@ -259,7 +261,7 @@
 
 #### Cobertura (Rspec)
 
-![Cobertura]()
+![Cobertura](images/rspecSprit2.jpg)
 
 
 #### RubyCritic Overview
