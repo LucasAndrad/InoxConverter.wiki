@@ -10,9 +10,9 @@
 ## 1. Introdução
  Este documento tem por finalidade especificar quais tipos de conversões a gem InoxConverter possui, e quais suas medidas suportadas.
 
-## 2. Comprimento
+## 2. Comprimento - Lenght
 
-|Nome português|Nome Inglês|Sigla|
+|Nome português|Name english|Sigla|
 |--------------|-----------|-----|
 |quilômetro|kilometer, kilometre|km|
 |hectômetro|hectometer, hectometre|hm|
@@ -28,7 +28,7 @@
 
 ## 3. Volume
 
-|Nome português|Nome Inglês|Sigla|
+|Nome português|Name english|Sigla|
 |--------------|-----------|-----|
 |metro cúbico|cubicmetre|m3|
 |decâlitro|decaliter|dal|
@@ -43,7 +43,7 @@
 
 ## 4. Area
 
-|Nome português|Nome Inglês|Sigla|
+|Nome português|Name english|Sigla|
 |--------------|-----------|-----|
 |quilômetro quadrado |square kilometre, square kilometer|km2|
 |metro quadrado|square meter, square metre|m2|
@@ -55,9 +55,9 @@
 |hectare|hectare|ha|
 |medida agrária|acre|ac|
 
-## 5. Massa
+## 5. Massa - Mass
 
-|Nome português|Nome Inglês|Sigla|
+|Nome português|Name english|Sigla|
 |--------------|-----------|-----|
 |tonelada|tonne, metric ton|t|
 |quilograma|kilogram|kg|
@@ -70,9 +70,9 @@
 |libra|pound|lb|
 |onça|ounce|oz|
 
-## 6. Tempo
+## 6. Tempo - Time
 
-|Nome português|Nome Inglês|Sigla|
+|Nome português|Name english|Sigla|
 |--------------|-----------|-----|
 |segundo|second|s|
 |minuto|minute|min|
@@ -83,7 +83,7 @@
 |ano bissexto|leap year|--|
 
 
-## 7. Formato de Data e hora
+## 7. Formato de Data e hora - Format date and time
 
 |Formato|Sigla|exemplo|
 |-----------|-----|-----|
@@ -95,11 +95,12 @@
 |24 horas, minutos e segundo|24hms|23:20:12|
 |12 horas, minutos e segundos|12hms|10:20:12 pm|
 
-## 8. Moedas
+## 8. Moedas - Currency
 
  Todas as moedas disponíveis estão listadas no topico 8.1 deste documento, assim qualquer moeda que não esteja dentre as constantes não poderá ter sua conversão realizada pela InoxConverter.
+O valore de cada moeda é fornecido pela [Api Yahoo](https://finance.yahoo.com/webservice/v1/symbols/allcurrencies/quote)
 
- ### 8.1 Tabela de moedas
+ ### 8.1 Tabela de moedas - Currency table 
 
 |Moeda|Sigla|País|
 |---------------|-----|--------------|
