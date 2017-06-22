@@ -5,6 +5,8 @@
 
 Este manual tem por finalidade auxiliar os usuários a usar a gem Inox Converte em seus projetos Ruby e Ruby ons Rails. Foi desenvolvida por alunos de graduação da universidade de Brasília UnB.
 
+Inox Converter é uma gem para conversão de medidas universais(peso, volume, tempo, moedas ...) além de formatação de hora e data nos principais formatos conhecidos.
+
 ## 2. Instalação
 
 A instalação pode ser feita de duas maneiras distintas, mas ambas tem o mesmo resultado.
@@ -109,4 +111,5 @@ Abaixo temos um exemplo para cada tipo de conversão e uma lista com as unidades
 <p><b>decameter ou decametre: </b>unidade que deseja obter o retorno, no exemplo acima o retorno será 3.44 decâmetros</p>
 <p><b>round(2)</b>arredonda para duas casas decimais a conversão</p>
 
-Para saber quais unidades de comprimento a Inox Converter suporta clique no link a seguir *[[Tipos-de-Conversao]]*
+Para saber quais unidades de comprimento a Inox Converter suporta clique no link a seguir: 
+* [[Tipos-de-Conversao]]

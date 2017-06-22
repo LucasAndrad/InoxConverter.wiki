@@ -5,6 +5,10 @@
 * [[ Política de trabalho ]]
 * [[ Metodologia de Desenvolvimento ]]
 
+# Uso da _gem_
+* [[Tutorial de Instalação]]
+* [[Manual de Usuário]]
+
 ## Requisitos
 * [[Documento de Visão]]
 * [[Especificação da proposta]]
@@ -35,6 +39,3 @@
 * [[Template Method GoF]]
 * [[Facade GoF]]
 * [[Strategy GoF]]
-
-# Uso da _gem_
-* [[Tutorial de Instalação]]
