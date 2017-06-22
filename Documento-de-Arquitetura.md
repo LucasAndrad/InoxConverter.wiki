@@ -23,7 +23,7 @@
 <p align='justify'>Por ser uma arquitetura definida pela comunidade que a mantém, na qual é definida a estrutura de pastas e disposição dos arquivos, tanto de configuração como de implementação, optou-se por seguir tal convenção, até mesmo para facilitar a contribuição de outros desenvolvedores externos à equipe.
 </p>
 
-[Estrutura de uma gem](images/estrurura_gem.png "Estrurua de uma gem")<p align='center'>Figura 01 - Estrutura de uma gem</p>
+![Estrutura de uma gem](images/estrurura_gem.png "Estrurua de uma gem")<p align='center'>Figura 01 - Estrutura de uma gem</p>
 
 <p align='justify'>A arquitetura foi desenvolvida com foco em um código bem estruturado, de fácil manutenção, reutilizável e que seja extensível sem a necessidade de grandes mudanças na estrutura da aplicação.</p>
 <p>Um outro ponto relevante para a arquitetura é o empacotamento da gem, que segue as melhores praticas recomendadas pela comunidade</p>
