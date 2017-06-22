@@ -1,5 +1,7 @@
-20/06/2017| 0.5 | Estrutura inicial do Documento| Gesiel Freitas |
-22/06/2017| 1.0 | Finalizando Documento | Lucas Andrade |
+|Data      |Versão|Modificações                                         |Autor            |
+|----------|------|-----------------------------------------------------|-----------------|
+|20/06/2017| 0.5 | Estrutura inicial do Documento| Gesiel Freitas |
+|22/06/2017| 1.0 | Finalizando Documento | Lucas Andrade |
 
 ## 1. Introdução
 
