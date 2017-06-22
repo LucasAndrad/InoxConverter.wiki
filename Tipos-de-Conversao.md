@@ -4,6 +4,7 @@
 |17/06/2017| 1.0 | Estrutura inicial do Documento e escrita dos tópicos referentes a moedas | Gesiel Freitas |
 |20/06/2017| 1.1 | Conclusão da tabela de moedas | Gesiel Freitas | 
 |20/06/2017| 1.2 | Conclusão da tabela de comprimento e volume | Gesiel Freitas |
+|22/06/2017| 1.3 | Corrigindo Tabelas | Lucas Andrade |
 
 
 ## 1. Introdução
@@ -84,7 +85,7 @@
 
 ## 7. Formato de Data e hora
 
-|formato||Sigla|exemplo|
+|Formato|Sigla|exemplo|
 |-----------|-----|-----|
 |yyyy/mm/dd|YMD|2017/01/13|
 |dd/mm/yyyy|DMY|13/01/2017|
@@ -99,6 +100,7 @@
  Todas as moedas disponíveis estão listadas no topico 8.1 deste documento, assim qualquer moeda que não esteja dentre as constantes não poderá ter sua conversão realizada pela InoxConverter.
 
  ### 8.1 Tabela de moedas
+
 |Moeda|Sigla|País|
 |---------------|-----|--------------|
 |DOLAR DOS EUA|USD|ESTADOS UNIDOS    |

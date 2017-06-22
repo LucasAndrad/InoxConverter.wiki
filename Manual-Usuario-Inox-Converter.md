@@ -1,4 +1,5 @@
-20/06/2017| 1.0 | Estrutura inicial do Documento| Gesiel Freitas |
+20/06/2017| 0.5 | Estrutura inicial do Documento| Gesiel Freitas |
+22/06/2017| 1.0 | Finalizando Documento | Lucas Andrade |
 
 ## 1. Introdução
 
@@ -8,29 +9,37 @@ Este manual tem por finalidade auxiliar os usuários a usar a gem Inox Converte 
 
 A instalação pode ser feita de duas maneiras distintas, mas ambas tem o mesmo resultado.
 
-1 - Para realizar a instalação da Inox Converter em seu projeto adicione essa linha no seu GemFile da sua aplicação.
-	
-	 gem 'inox_converter'
+### 2.1 Gemfile 
+Para realizar a instalação da Inox Converter em seu projeto adicione essa linha no seu GemFile da sua aplicação.
 
+```ruby	
+  gem 'inox_converter'
+```
 Após isso no terminal execute o comando abaixo
 
-	 bundle install
-
+```script
+  bundle install
+```
 pronto a inox converter já esta pronta para uso.	
 
-2 - Para instalar a partir do gem install execute o comando abaixo
+### 2.2 Terminal
+Para instalar a partir do gem install execute o comando abaixo
 
-	gem install inox_converter
+```script
+  gem install inox_converter
+```
 
 pronto a inox converter já esta pronta para uso.
 
-## 2. Convertendo unidades de comprimento
+## 3. Convertendo unidades
+Abaixo temos um exemplo para cada tipo de conversão e uma lista com as unidades possível de cenversão
 
-2.1 exemplos de conversão
-
+### 3.1 Comprimento
 <p><b>exemplo:</b> converter 20 quilômetros para metros</p>
 
-<i>metro = InoxConverter.convertLenght(20, "kilometer", 'meter')</i>
+```ruby	
+  metro = InoxConverter.convertLenght(20, "kilometer", 'meter')
+```
 
 <p><b>metro:</b> guarda o valor de retorno da conversão.
 <p><b>kilometer ou kilometre: </b>unidade de medida que você dispoe no caso vale 20 referente ao primeiro valor do parametro da função.</p>
@@ -38,20 +47,62 @@ pronto a inox converter já esta pronta para uso.
 
 <p><b>Observação importante:</b> todos os parametros da funcão devem esta em inglês.</p>
 
-<p><b>exemplo:</b> converter 30 decâmetros para decímetros</p>
+### 3.2 Área
+<p><b>exemplo:</b> converter 10 hectares para kilometros quadrados</p>
 
-<i>decimetro = InoxConverter.convertLenght(30, "decameter", "decimeter")</i>
+```ruby	
+  metro = InoxConverter.convertArea(10, "hectare", "km2")
+```
 
+### 3.3 Moedas
+<p><b>exemplo:</b> converter 10 Reais para Dolares</p>
 
-<p><b>decimetro:</b> guarda o valor de retorno da conversão.
-<p><b>decameter ou decametre: </b>unidade de medida que você dispoe no exemplo vale 30 referente ao primeiro valor do parametro da função.</p>
-<p><b>decimeter ou decimetre: </b>unidade que deseja obter o retorno, no exemplo acima o retorno será 2000 decimetros</p>
+```ruby	
+  reais = InoxConverter.convertCurrency(10, "BRL", "USD")
+```
 
-### 2.2 Limitando as casas decimais
+### 3.4 Formatação Data
+<p><b>exemplo:</b> formatar para formato brasileiro dia / mês / ano</p>
 
-<p><b>exemplo:</b> converter 344.4 decimetros em decâmetros</p>
+```ruby	
+  data = InoxConverter.convertDateFormat(Date.today, "DMY")
+```
 
-<i>decamentro = InoxConverter.convertLenght(344.4, "decimeter", "decameter").round(2)</i>
+### 3.5 Massa
+<p><b>exemplo:</b> converter 0.9 toneladas para gramas </p>
+
+```ruby	
+  massa = InoxConverter.convertMass(0.9, "tonne", "g")
+```
+
+### 3.6 Tempo
+<p><b>exemplo:</b> converter 1 minuto para segundos </p>
+
+```ruby	
+  time = InoxConverter.convertTime(1, "min", "s")
+```
+
+### 3.7 Formação Hora
+<p><b>exemplo:</b> Formartar hora para 24 horas com minutos e segundos </p>
+
+```ruby	
+  time_24h_format = InoxConverter.convertTimeFormat(Time.now, "24hms")
+```
+
+### 3.8 Volume
+<p><b>exemplo:</b> converter 1.459 litro para metro cúbico </p>
+
+```ruby	
+  volume = InoxConverter.convertVolume(1.459, "l", "m3")
+```
+
+### 3.9 Limitando as casas decimais
+
+<p><b>exemplo:</b> converter 344.4 decimetros em decâmetros com duas casas decimais</p>
+
+```ruby
+  decamentro = InoxConverter.convertLenght(344.4, "decimeter", "decameter").round(2)
+```
 
 <p><b>decamentro:</b> guarda o valor de retorno da conversão igual a 3.44.
 <p><b>decimeter ou decimetre:</b>unidade de medida que você dispoe no exemplo vale 30 referente ao primeiro valor do parametro da função.</p>
@@ -59,16 +110,3 @@ pronto a inox converter já esta pronta para uso.
 <p><b>round(2)</b>arredonda para duas casas decimais a conversão</p>
 
 Para saber quais unidades de comprimento a Inox Converter suporta clique no link a seguir *[[Tipos-de-Conversao]]*
-
-
-## 4. Convertendo unidades de volume
-
-## 5. Convertendo unidades de massa
-
-## 6. Convertendo unidades de massa
-
-## 7. Convertendo unidades de tempo
-
-## 7. Convetendo Data e hora
-
-## 8. convertendo moedas
