@@ -7,6 +7,7 @@
 
 # Uso da _gem_
 * [[Manual de Usuário]]
+* [[Tipos de Conversão]]
 
 ## Requisitos
 * [[Documento de Visão]]
