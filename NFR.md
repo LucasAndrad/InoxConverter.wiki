@@ -2,6 +2,7 @@
 |----------|------|-----------------------------------------------------|-----------------|
 |01/06/2017| 1.0  | Listagem dos requisitos não-funcionais, estratégias, rascunho do NFR | Gesiel Freitas e Júlio Xavier |
 |01/06/2017| 1.1  | Modelagem do NFR e especificação mais detalhada | Gesiel Freitas |
+|22/06/2017| 2.0  | Atualização do framework e edição dos tópicos   | Gesiel Freitas |
 
 ## 1. Introdução
 
@@ -9,7 +10,7 @@
 
 ## 2. Modelagem
 
-![NFR-Framework](images/nfr_desenho.jpg "NFR-Framework")
+![NFR-Framework](images/nfr_desenhoV2.jpg "NFR-Framework")
 
 
 ## 3. Especificações
