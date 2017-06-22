@@ -65,6 +65,7 @@ Abaixo temos um exemplo para cada tipo de conversão e uma lista com as unidades
 ```ruby	
   usd = InoxConverter.convertCurrency(10, "BRL", "USD")
 ```
+<p>Para converter moedas deve-se utilizar as siglas em maiúsculas como no exemplo acima, para saber quais moedas estão disponíveis e suas siglas clique no link do final da página.</p>
 
 ### 3.4 Formatação Data
 <p><b>exemplo:</b> formatar para formato brasileiro dia / mês / ano</p>
@@ -114,5 +115,12 @@ Abaixo temos um exemplo para cada tipo de conversão e uma lista com as unidades
 <p><b>decameter ou decametre: </b>unidade que deseja obter o retorno, no exemplo acima o retorno será 3.44 decâmetros</p>
 <p><b>round(2)</b>arredonda para duas casas decimais a conversão</p>
 
-Para saber quais unidades de comprimento a Inox Converter suporta clique no link a seguir: 
+<p><b>exemplo:</b> converter 20 euros em dolares</p>
+
+```ruby 
+  usd = InoxConverter.convertCurrency(10, "EUR", "USD").round(3)
+```
+<p>Limitando o resultado em 3 casas decimais</p>
+
+Para saber os tipos de conversão realizados pela Inox Converter clique no link a seguir: 
 * [[Tipos-de-Conversão]]
