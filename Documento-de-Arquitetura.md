@@ -4,15 +4,15 @@
 |------------|--------|------------------------------------|-------------------|
 | 29/05/2017 | 1.0    | Análise da problemática            | Júlio, Nicácio, Gesiel, Jhonatan |
 | 29/05/2017 | 1.1    | Criação do documento e estrutura básica | Jhonatan Alves |
-| 30/05/2017 | 1.2    | Atualização da introdução | Jhonatan Alves |
-| 30/05/2017 | 1.3    | Diagrama de casos de uso incluído | Jhonatan Alves |
-| 31/05/2017 | 1.4    | Estruturação do Diagrama de Classes | Todos |
-| 01/06/2017 | 1.5    | Primeira versão estável do Diagrama de Classes | Jhonatan Alves |
-| 02/06/2017 | 1.6    | Revisão do diagrama e ajustes nos pontos de reutilização | Júlio Xavier | 
-| 02/06/2017 | 1.7    | Linkagem com o documento de literatura e atualização do diagrama de casos de uso | Nicácio Arruda |
-| 02/06/2017 | 1.8    | Diagrama Classes atualizado | Jhonatan Alves |
-| 16/06/2017 | 1.9    | Diagrama Classes atualizado | Jhonatan Alves |
-| 18/06/2017 | 2.0    | Especificação Implantação e Instalação | Gesiel Freitas| 
+| 30/05/2017 | 1.2    | Diagrama de casos de uso incluído | Jhonatan Alves |
+| 31/05/2017 | 1.3    | Estruturação do Diagrama de Classes | Todos |
+| 01/06/2017 | 1.4    | Primeira versão estável do Diagrama de Classes | Jhonatan Alves |
+| 02/06/2017 | 1.5    | Revisão do diagrama e ajustes nos pontos de reutilização | Júlio Xavier | 
+| 02/06/2017 | 1.6    | Linkagem com o documento de literatura e atualização do diagrama de casos de uso | Nicácio Arruda |
+| 02/06/2017 | 1.7    | Diagrama Classes atualizado | Jhonatan Alves |
+| 16/06/2017 | 1.8    | Diagrama Classes atualizado | Jhonatan Alves |
+| 18/06/2017 | 1.9    | Especificação Implantação e Instalação | Gesiel Freitas| 
+| 22/06/2017 | 2.0    | Detalhamento do padrão arquitetural | Júlio Xavier e Gesiel Freitas |
 
 ### 1. Introdução
 <p align='justify'>O Documento de Arquitetura de Software tem como propósito fornecer a projeção e especificação da estrutura geral implementada no sistema, fornecendo todas as informações referentes ao controle da arquitetura, além de informações básicas sobre os requisitos arquiteturais e casos de uso presentes. Ele não se limita a apenas mostrar seu modelo arquitetural, mas também leva em consideração todo o sistema, sendo na fase de desenvolvimento ou na de uso do usuário.</p>
@@ -23,7 +23,7 @@
 <p align='justify'>Por ser uma arquitetura definida pela comunidade que a mantém, na qual é definida a estrutura de pastas e disposição dos arquivos, tanto de configuração como de implementação, optou-se por seguir tal convenção, até mesmo para facilitar a contribuição de outros desenvolvedores externos à equipe.
 </p>
 
-[Estrutura de uma gem](images/estrurura_gem.png "Estrurua de uma gem")<p align='center'>Figura 01 - Estrutura de uma gem</p>
+![Estrutura de uma gem](images/estrurura_gem.png "Estrurua de uma gem")<p align='center'>Figura 01 - Estrutura de uma gem</p>
 
 <p align='justify'>A arquitetura foi desenvolvida com foco em um código bem estruturado, de fácil manutenção, reutilizável e que seja extensível sem a necessidade de grandes mudanças na estrutura da aplicação.</p>
 <p>Um outro ponto relevante para a arquitetura é o empacotamento da gem, que segue as melhores praticas recomendadas pela comunidade</p>
