@@ -98,7 +98,7 @@
 ## 8. Moedas - Currency
 
  Todas as moedas disponíveis estão listadas no topico 8.1 deste documento, assim qualquer moeda que não esteja dentre as constantes não poderá ter sua conversão realizada pela InoxConverter.
-O valore de cada moeda é fornecido pela [Api Yahoo](https://finance.yahoo.com/webservice/v1/symbols/allcurrencies/quote)
+O valor de cada moeda é fornecido pela [Api do Yahoo](https://finance.yahoo.com/webservice/v1/symbols/allcurrencies/quote)
 
  ### 8.1 Tabela de moedas - Currency table 
 
