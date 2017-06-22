@@ -115,4 +115,4 @@ Abaixo temos um exemplo para cada tipo de conversão e uma lista com as unidades
 <p><b>round(2)</b>arredonda para duas casas decimais a conversão</p>
 
 Para saber quais unidades de comprimento a Inox Converter suporta clique no link a seguir: 
-* [[Tipos-de-Conversao]]
+* [[Tipos-de-Conversão]]
