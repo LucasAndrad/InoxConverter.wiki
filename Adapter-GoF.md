@@ -3,7 +3,8 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------| 
 |31/05/2017| 0.5 | Estrutura inicial do Documento | Lucas Andrade | 
-|01/05/2017| 1.0 | Adicionando Modelagem e detalhes da mesma | Lucas Andrade, Júlio Xavier e Jhonatan Alves | 
+|01/05/2017| 1.0 | Adicionando Modelagem e detalhes da mesma | Lucas Andrade, Júlio Xavier e Jhonatan Alves |
+|22/06/2017| 1.1 | atualizando modelagem | Gesiel Freitas | 
 
 ## 1. Adapter
 Adapter (as vezes chamado de Wrapper) é um padrão GoF estrutural que tem como finalidade converter uma interface de um classe para que essa se comunique com a interface de outra classe inconpatível. Assim quando temos uma classe cuja a interface possui respostas ou conteúdos que não combinam com o esperado pelo cliente (ou por outra classe intermediária). 
@@ -15,12 +16,12 @@ A motivação para utilizar esse padrão no projeto InoxConverter se deve ao fat
 O problema a ser solucionado é que o Adapter vai tratar os dados fornecidos pela API (em formato JSON) para que eles possam ser utilizados nas funções de conversão escritas em código Ruby (versão da linguagem 2.3.1). Com isso o Adapter se mostra bastante eficiente para resolver a imcompatibilidade dos dados manipulados entre as classes da aplicação.
 
 ## 2. Modelagem
-![Adapter](images/adapter_inoxConverter.png "Modelagem do Adapter")
+![Adapter](images/adapterV2.jpg "Modelagem do Adapter")
     <p align='center'>Figura 01 - Modelagem do Adapter</p>
 
 ### 2.1 Detalhes da modelagem
-A classe API será o nosso Adaptee, pois é o sistema já existente que precisa ser adaptado ao nosso (o novo sistema).
+A classe API será o nosso Adaptee, pois é a classe responsável por consume a api de cotação de moedas em formato XML e que precisa ser adaptado.
 
-A classe CurrencyAdapter será a classe que vai fazer a adapção dos dados de JSON (classe API, adaptee)  para Ruby (classe Currency, target).
+A classe CurrencyAdapter será a classe que vai fazer a adapção dos dados de XML (classe API, adapter)  para Ruby (classe Currency, target).
 
 A classe Currency será nosso Alvo (target), ou seja, a classe que o cliente (usuário da gem), vai utilizar.
