@@ -44,7 +44,7 @@ Nesse sistema haverá dois atores: o desenvolvedor Ruby e o aplicação que cons
 
 ### 5. Diagrama de Classes
 
-![Diagrama de Classes](images/ClassDiagramV3.png "Diagrama de Classes Atualizado")
+![Diagrama de Classes](images/ClassDiagramV4.png "Diagrama de Classes Atualizado")
     <p align='center'>Figura 03 - Diagrama de Classes.</p>
 
 | Data       |  Versões anteriores                     |
