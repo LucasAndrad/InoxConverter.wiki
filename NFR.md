@@ -15,24 +15,22 @@
 ## 3. Especificações
 
 ### 3.1 Confiabilidade
-* <p align='justify'><b>Tolerância a Falhas:</b> Esta propriedade permite que após falhas em alguns de seus componentes (módulos) o framework continue operando.</p>
 
-* <p align='justify'><b>Integridade:</b> Esta propriedade visa garantir a precisão dos cálculos das conversões.
+* <p align='justify'><b>Precisão:</b> Esta propriedade visa garantir a precisão dos cálculos das conversões, uma vez que o framework não faz arrendondamentos de calcúlos por padrão, somente se o usuário quiser este arrendodamento o mesmo estará ciente desta operação, desse modo mantém-se a precisão de acordo com o que o usuário precisar.
 
-* <p align='justify'><b>Disponibilidade:</b> Propriedade de o framework estar disponível para uso, sempre que possível, se adequando as atualizações do ruby.
+* <p align='justify'><b>Disponibilidade:</b> Propriedade de o framework esta disponível para uso,  esta proproedade foi alcançada com a publicação da Inox Converter no repositorio global do RubyGems onde a mesma ficará disponível para uso através da sua instalação.
 
 ### 3.2 Usabilidade
-* <p align='justify'><b>Aprendizagem:</b> Esta característica esta ligada ao uso, uma vez que faz-se uso do framework o usuário estará familiarizado com as funcionalidades do Framework.
 
-* <p align='justify'><b>Operabilidade:</b>	O Framework deve se manter funcional dentro dos requisitos estabelecidos para seu perfeito uso.
+* <p align='justify'><b>Aprendizagem:</b> Esta característica esta ligada ao uso, uma vez que faz-se uso do framework o usuário estará familiarizado com as funcionalidades do mesmo, este requisito de qualidade pode ser visto com a implementação do padrão Facade, onde o mesmo tira a complexidade de uso do sistema se comportando como uma fachada.
 
-* <p align='justify'><b>Proteção contra erros do usuário:</b>	O Framework deve esta preparado para se proteger aos erros cometidos pelos usuários que o utilizaram.</p>
+
+* <p align='justify'><b>Proteção contra erros do usuário:</b>	O Framework deve esta preparado para se proteger aos erros cometidos pelos usuários que o utilizaram, um bom exemplo de como essa caracteristica esta tratada no inox converter é para o caso de o usuário tentar usar uma moeda que não esta disponível para conversão, retornando o valor zero(0).</p>
 
 ### 3.3 Manutenibilidade
 
-* <p align='justify'><b>Modularidade:</b> O Framework é dividido em partes, onde estas partes são responsáveis por determinada ação especifica do sistema facilitando sua manitenção.</p>
 
-* <p align='justify'><b>Reusabilidade:</b>	Pode ser acoplado novos valores para conversão, como novas funcionalidades.</p>
+* <p align='justify'><b>Reusabilidade:</b>	A Reusabilidade é um atributo de qualidade presente na Inox converter por ser uma gem, a mesma pode ser usada em multiplas aplicações diferentes, bastando integrar a mesma ao seu projeto.</p>
 
 ## 4. Referências
 
