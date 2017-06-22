@@ -2,6 +2,7 @@
 |----------|------|-----------------------------------------------------|-----------------|
 |20/06/2017| 0.5 | Estrutura inicial do Documento| Gesiel Freitas |
 |22/06/2017| 1.0 | Finalizando Documento | Lucas Andrade |
+|22/06/2017| 1.1 | Corringindo erros de digitação | Gesiel Freitas|
 
 ## 1. Introdução
 
@@ -55,14 +56,14 @@ Abaixo temos um exemplo para cada tipo de conversão e uma lista com as unidades
 <p><b>exemplo:</b> converter 10 hectares para kilometros quadrados</p>
 
 ```ruby	
-  metro = InoxConverter.convertArea(10, "hectare", "km2")
+  quilometros_quadrados = InoxConverter.convertArea(10, "hectare", "km2")
 ```
 
 ### 3.3 Moedas
-<p><b>exemplo:</b> converter 10 Reais para Dolares</p>
+<p><b>exemplo:</b> converter 10 Reais para Dolares Americanos</p>
 
 ```ruby	
-  reais = InoxConverter.convertCurrency(10, "BRL", "USD")
+  usd = InoxConverter.convertCurrency(10, "BRL", "USD")
 ```
 
 ### 3.4 Formatação Data
