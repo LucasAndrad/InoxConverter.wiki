@@ -13,6 +13,7 @@
 | 16/06/2017 | 1.8    | Diagrama Classes atualizado | Jhonatan Alves |
 | 18/06/2017 | 1.9    | Especificação Implantação e Instalação | Gesiel Freitas| 
 | 22/06/2017 | 2.0    | Detalhamento do padrão arquitetural | Júlio Xavier e Gesiel Freitas |
+| 22/06/2017 | 2.1    | atualização do diagrama de classes | Júlio Xavier e Gesiel Freitas |
 
 ### 1. Introdução
 <p align='justify'>O Documento de Arquitetura de Software tem como propósito fornecer a projeção e especificação da estrutura geral implementada no sistema, fornecendo todas as informações referentes ao controle da arquitetura, além de informações básicas sobre os requisitos arquiteturais e casos de uso presentes. Ele não se limita a apenas mostrar seu modelo arquitetural, mas também leva em consideração todo o sistema, sendo na fase de desenvolvimento ou na de uso do usuário.</p>
@@ -51,6 +52,7 @@ Nesse sistema haverá dois atores: o desenvolvedor Ruby e o aplicação que cons
 |------------|-----------------------------------------|
 | 02/06/2017 | [Versão 1](images/ClassDiagramV1.png)   |
 | 02/06/2017 | [Versão 2](images/ClassDiagramV2.png)   |
+| 22/06/2017 | [Versão 3](images/ClassDiagramV3.png)   |
 
 ### 6. Pontos de Reutilização
 
