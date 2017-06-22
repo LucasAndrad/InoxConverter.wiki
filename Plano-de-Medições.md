@@ -1,8 +1,9 @@
 ## Histórico de Revisão
 | Data       | Versão | Descrição            | Autor             |
 |------------|--------|----------------------|-------------------|
-| 17/04/2017 | 1.0    | Introdução e GQM     | Vinícius Carvalho |
-| 31/05/2017 | 1.0    | Adaptação ao contexto da Gem InoxConverter     | Júlio Xavier e Lucas Andrade |
+| 29/05/2017 | 1.0    | Introdução e GQM     | Vinícius Carvalho |
+| 31/05/2017 | 1.2    | Adaptação ao contexto da Gem InoxConverter     | Júlio Xavier e Lucas Andrade |
+| 21/06/2017 | 2.0    | Adaptações finais   | Júlio Xavier e Lucas Andrade |
 
 # 1. Introdução
 
