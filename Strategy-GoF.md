@@ -3,6 +3,8 @@
 |Data      |Versão|Modificações                                         |Autor            |
 |----------|------|-----------------------------------------------------|-----------------|
 |17/06/2017| 1.0 | Estrutura inicial do Documento e escrita dos tópicos | Gesiel Freitas |
+|22/06/2017| 1.1 | Adicionando tópicos e exemplo de implementação | Nicácio Arruda |
+
 
 
 ## 1. Strategy
