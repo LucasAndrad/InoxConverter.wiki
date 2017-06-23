@@ -19,7 +19,7 @@ Com o objetivo de fornecer um acesso único as diversas conversões disponíveis
 Assim a interação dos usuários da gem InoxConverter com a própria gem fica muito mais simples.
 
 ## 2. Modelagem
-![Facade](images/facade_inoxConverter.png "Modelagem do Facade")
+![Facade](images/facade_v02.png "Modelagem do Facade")
     <p align='center'>Figura 01 - Modelagem do Facade</p>
 
 ### 2.1 Detalhes da modelagem
