@@ -1,9 +1,10 @@
 ## Histórico da revisão
 
 |Data      |Versão|Modificações                                         |Autor            |
-|----------|------|-----------------------------------------------------|-----------------| 
-|02/05/2017| 1.0  |Estruturação do Documento e Descrição do uso do Padrão | Vinicius Carvalho | 
+|----------|------|-----------------------------------------------------|-----------------|
+|02/05/2017| 1.0  |Estruturação do Documento e Descrição do uso do Padrão | Vinicius Carvalho |
 |02/05/2017| 1.1  |Complementação dos tópicos | Nicácio Arruda |
+|22/06/2017| 1.1  |Adição dos detalhes de Implemtação | Nicácio Arruda |
 
 ## 1. Template Method
 <p align='justify'> O padrão <i>Template Method</i> é utilizado quando uma ordem fixa de passos deve ser seguida para a resolução de um problema porém estes passos podem ser implementados de diferentes maneiras a depender de cada situação.
@@ -20,5 +21,22 @@ O InoxConverter possui uma série de conversões diretas e indiretas. Para a rea
 
 ## 2. Modelagem
 [![template_method.png](https://s1.postimg.org/cdrl3ize7/template_method.png)](https://postimg.org/image/ev3casjaj/)
+
 ### 2.1 Detalhes da modelagem
-Na classe abstrata <i>Converter</i> temos a declaração da assinatura do método <i>convert</i> que é um dos passos que devem ser seguidos, e acompanhado dele temos o método template, que definirá a ordem dos passos. Em cada subclasse o passo <i>convert</i> será implementado de forma diferente mas sempre será executado obedecendo a ordem definida no método template.
+Na classe abstrata <i>Converter</i> temos os métodos abstratos que definem quais passos devem ser implementados pelas subclasses de <i>Converter</i>. Neste contexto temos o método <i>convert</i> que define a ordem em que os passos irão ser executados. Este método não é abstrato, é implementado na própria classe <i>Converter</i>. Quando este método é chamado, ele executa uma série de operações (passos sempre numa ordem fixa). Os passos se diferem em implementação em cada subclasse.
+
+
+### 2.1 Detalhes da Implementação
+
+Método Convert da classe Converter que define a ordem em que os passos seguirão;
+
+![Convert Code](images/Convert_Code.png)
+
+Métodos abstrato da classe <i>Converter</i> que deve ser implementado nas subclasses
+
+![InitDictionary_Code](images/InitDictionary_Code.png)
+
+Implementação do método abstrato InitDictionary na classe Area, que consiste em um dos passos executados pela classe que herda de <i>Convert</i>.
+
+
+![Area Code](images/Area_Code.png)
