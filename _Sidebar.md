@@ -35,8 +35,8 @@
 * [[Sprint2 Métricas e Resultados]]
 
 ## Padrões de Projeto
-* [[Adapter GoF]]
 * [[Template Method GoF]]
 * [[Facade GoF]]
 * [[Strategy GoF]]
+* [[Adapter GoF]]
 * [[Grasps]]
