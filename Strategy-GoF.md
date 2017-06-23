@@ -1,8 +1,8 @@
 ## Histórico da revisão
 
 |Data      |Versão|Modificações                                         |Autor            |
-|----------|------|-----------------------------------------------------|-----------------| 
-|17/06/2017| 1.0 | Estrutura inicial do Documento e escrita dos tópicos | Gesiel Freitas | 
+|----------|------|-----------------------------------------------------|-----------------|
+|17/06/2017| 1.0 | Estrutura inicial do Documento e escrita dos tópicos | Gesiel Freitas |
 
 
 ## 1. Strategy
@@ -27,9 +27,24 @@ As classes de especializações, serão responsáveis por determinar seus compor
 
 A classe InoxConverter será a cliente responsável por usar as estratégias determinadas nas especializações da classe abstrata converter.
 
+### 2.2 Detalhes na implementação
+
+No trecho de código a seguir vemos a implementação do método convert da classe Converter
+![Converter Code](images/Converter_Code.png)
+
+No trecho de código a seguir vemos a implementação do método addUnit da classe Converter
+![Converter_Code1](images/Converter_Code1.png)
+
+No trecho de código a seguir vemos a classe Lenght. Esta classe herda de Converter e especializa o comportamento através da sobrescrita do método initDictionary. Desta forma ela utiliza sua própria estratégia para lidar com seu dicionário de dados.
+
+![Lenght_Code](images/Lenght_Code.png)
+
+O mesmo acontece para as demais classes que herdam de Converter e implementam seus dicionários.
+
+![Area_Code](images/Area_Code.png)
+
 ### 3. 0 Referências
 
 1.0 DEVMEDIA: Estudo e Aplicação do Padrão de Projeto Strategy - disponível em <http://www.devmedia.com.br/estudo-e-aplicacao-do-padrao-de-projeto-strategy/25856> acessado em 17 de junho de 2017.
 
 2.0 Marcos Brizeno: Mão na Massa Strategy - disponivel em <https://brizeno.wordpress.com/category/padroes-de-projeto/strategy/> acessado em 17 de junho de 2017.
-

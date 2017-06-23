@@ -1,4 +1,4 @@
-##Sprint 2
+## Sprint 2
 
 ## Histórico de Revisão
 
@@ -255,7 +255,7 @@
 ## 2 Resultados
 ### 2.1 Histórias Finalizadas
 
-
+Ao final da Sprint todas as histórias foram entregues e devidamente testadas.
 
 ### 2.2 qualidade
 
