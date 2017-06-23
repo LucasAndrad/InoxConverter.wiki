@@ -29,12 +29,16 @@ A classe CurrencyAdapter será a classe que vai fazer a adapção dos dados de X
 A classe Currency será nosso Alvo (target), ou seja, a classe que o cliente (usuário da gem), vai utilizar.
 
 ### 2.2 Detalhes da Implementação
+
 Trecho de código da classe API -- Adaptee
+
 ![API Code](images/API_Code.png)
 
 Classe CurrencyAdapter
+
 ![Currency Adapter Code](images/CurrencyAdapte_Code.png)
 
 
 Classe Currency
+
 ![Currency Code](images/Currency_Code.png)
