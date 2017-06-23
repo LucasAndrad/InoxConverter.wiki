@@ -14,12 +14,16 @@
 | 18/06/2017 | 1.9    | Especificação Implantação e Instalação | Gesiel Freitas| 
 | 22/06/2017 | 2.0    | Detalhamento do padrão arquitetural | Júlio Xavier e Gesiel Freitas |
 | 22/06/2017 | 2.1    | atualização do diagrama de classes | Júlio Xavier e Gesiel Freitas |
+| 23/06/2017 | 2.2    | Revisão Final | Lucas Andrade |
 
 ### 1. Introdução
 <p align='justify'>O Documento de Arquitetura de Software tem como propósito fornecer a projeção e especificação da estrutura geral implementada no sistema, fornecendo todas as informações referentes ao controle da arquitetura, além de informações básicas sobre os requisitos arquiteturais e casos de uso presentes. Ele não se limita a apenas mostrar seu modelo arquitetural, mas também leva em consideração todo o sistema, sendo na fase de desenvolvimento ou na de uso do usuário.</p>
 
 ### 2.    Representação da Arquitetura
-<p align='justify'>Neste projeto a arquitetura segue o padrão arquitetural definido pela comunidade mantenedora das  gems, <b>RubyGems</b>. O padrão deve ser seguido para que a gem possa ser publicada e ficar disponível para comunidade Ruby utilizá-la em seus projetos, ou seja, aceita no repositório global das gems hospedada em www.rubygems.org.</p>
+<p align='justify'>Neste projeto a arquitetura segue o padrão arquitetural definido pela comunidade mantenedora das  gems, <b>RubyGems</b>. O padrão deve ser seguido para que a gem possa ser publicada e ficar disponível para comunidade Ruby utilizá-la em seus projetos, ou seja, aceita no repositório global das gems hospedada em www.rubygems.org
+
+.</p>
+
 
 <p align='justify'>Por ser uma arquitetura definida pela comunidade que a mantém, na qual é definida a estrutura de pastas e disposição dos arquivos, tanto de configuração como de implementação, optou-se por seguir tal convenção, até mesmo para facilitar a contribuição de outros desenvolvedores externos à equipe.
 </p>
@@ -80,13 +84,19 @@ para um material detalhado acerca dos **Frameworks** e **Reutilização de Softw
 #### 7.2. Publicação da InoxConverter no RubyGems
 
 * <p align='justify'><b>Empacotar: </b>Para empacotar a gem é preciso rodar o comando</p> 
-    <i>gem build inox_converter.gemspec<i/></p> 
+
+```script
+gem build inox_converter.gemspec
+```
 <p align='justify'>Será gerando um arquivo inox_converter.gem</p>
 
 * <p align='justify'><b>Registar uma conta em RubyGems: </b>Para que a gem possa ser publicada no repositorio oficial do ruby é preciso ter uma conta registrada, deve-se acessar o site www.rubygems.org e criar uma conta.</p>
 
 * <p align='justify'><b>enviar a gem para o repositorio: </b>Após a conta ser criada basta rodar o comando </p>
-    <i>gem push inox_converter.gem </i>
+
+```script
+gem push inox_converter.gem
+```
 <p align='justify'>Digitar seu email e senha e pronto, se não tiver outra gem publicada com esse mesmo nome a inox_converter estará publicada no repositorio global.</p>
 
 #### 7.3 Instalação
@@ -96,9 +106,9 @@ para um material detalhado acerca dos **Frameworks** e **Reutilização de Softw
 
 <p align='justify'>Na pasta da aplicação Ruby, especifique a inox_converter como dependencia do seu projeto, junto com suas dependências.</p>
 
-<p align='justify'><i>gem 'inox_converter' </i></p>
-<p align='justify'>gem 'rest-client'</p>
-
+```ruby
+gem 'inox_converter'
+```
 <p align='justify'>Depois é só rodar o comando bundle install na raiz da aplicação.</p>
 
 
@@ -106,8 +116,9 @@ para um material detalhado acerca dos **Frameworks** e **Reutilização de Softw
 
 <p align='justify'>Na pasta raiz da aplicação rodar o comando</p>
 
-<p align='justify'><i>gem install inox_converter</i></p>
-<p align='justify'><i>gem install rest-client</i></p>
+```script
+gem install inox_converter
+```
 
 <p align='justify'>Pronto a gem inox_converter estará pronta para uso.</p>
 
